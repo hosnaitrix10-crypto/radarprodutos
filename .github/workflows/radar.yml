@@ -1,0 +1,29 @@
+name: Radar de produtos
+on:
+  schedule:
+    - cron: "0 10 * * *"   # 07:00 no horário de Brasília
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python radar.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Salvar relatório e abrir Issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Radar $(date +%F)" && git push)
+          gh issue create --title "Radar de produtos $(date +%F)" --body-file "reports/$(date +%F).md"
