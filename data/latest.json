@@ -1,7 +1,34 @@
 {
  "kit brocas sds plus": {
-  "g_trends": 7.821428571428571,
+  "g_trends": 7.857142857142857,
   "interesse": 7,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true
+ },
+ "parafusadeira sem fio": {
+  "g_trends": 8.43205574912892,
+  "interesse": 21,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true
+ },
+ "medidor a laser": {
+  "g_trends": 40.25,
+  "interesse": 39,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true
+ },
+ "organizador de ferramentas": {
+  "g_trends": 33.25,
+  "interesse": 32,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -17,17 +44,35 @@
   "score": 45,
   "oportunidade": true
  },
+ "serra tico-tico": {
+  "g_trends": 1.6502242152466369,
+  "interesse": 16,
+  "sustentado": false,
+  "crescimento": 65,
+  "saturacao": null,
+  "score": 32,
+  "oportunidade": true
+ },
  "aspirador portátil": {
-  "g_trends": 1.2841259459964496,
-  "interesse": 60,
+  "g_trends": 1.2866898954703831,
+  "interesse": 61,
   "sustentado": true,
-  "crescimento": 28,
+  "crescimento": 29,
   "saturacao": null,
   "score": 14,
   "oportunidade": false
  },
+ "lixadeira orbital": {
+  "g_trends": 1.1897111199050259,
+  "interesse": 66,
+  "sustentado": true,
+  "crescimento": 19,
+  "saturacao": null,
+  "score": 10,
+  "oportunidade": false
+ },
  "chave catraca": {
-  "g_trends": 1.099688689034936,
+  "g_trends": 1.1002421307506054,
   "interesse": 70,
   "sustentado": true,
   "crescimento": 10,
@@ -41,37 +86,10 @@
   "score": 0,
   "oportunidade": false
  },
- "parafusadeira sem fio": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "medidor a laser": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "serra tico-tico": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "lixadeira orbital": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
  "mini serra elétrica sem fio": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "organizador de ferramentas": {
+  "g_trends": 0.3902439024390244,
+  "interesse": 0,
+  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
