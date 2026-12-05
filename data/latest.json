@@ -1,13 +1,4 @@
 {
- "kit brocas sds plus": {
-  "g_trends": 7.857142857142857,
-  "interesse": 7,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "oportunidade": true
- },
  "parafusadeira sem fio": {
   "g_trends": 8.43205574912892,
   "interesse": 21,
@@ -18,7 +9,7 @@
   "oportunidade": true
  },
  "medidor a laser": {
-  "g_trends": 40.25,
+  "g_trends": 40.32142857142857,
   "interesse": 39,
   "sustentado": false,
   "crescimento": 100,
@@ -35,27 +26,36 @@
   "score": 50,
   "oportunidade": true
  },
+ "lanterna led de trabalho": {
+  "g_trends": 7.714285714285714,
+  "interesse": 7,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true
+ },
  "espaçador e nivelador de piso": {
-  "g_trends": 1.9,
+  "g_trends": 1.8285714285714285,
   "interesse": 4,
   "sustentado": false,
-  "crescimento": 90,
+  "crescimento": 83,
   "saturacao": null,
-  "score": 45,
+  "score": 42,
   "oportunidade": true
  },
  "serra tico-tico": {
-  "g_trends": 1.6502242152466369,
+  "g_trends": 1.6604740550928891,
   "interesse": 16,
   "sustentado": false,
-  "crescimento": 65,
+  "crescimento": 66,
   "saturacao": null,
-  "score": 32,
+  "score": 33,
   "oportunidade": true
  },
  "aspirador portátil": {
-  "g_trends": 1.2866898954703831,
-  "interesse": 61,
+  "g_trends": 1.2903225806451613,
+  "interesse": 60,
   "sustentado": true,
   "crescimento": 29,
   "saturacao": null,
@@ -63,7 +63,7 @@
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 1.1897111199050259,
+  "g_trends": 1.1890779580530273,
   "interesse": 66,
   "sustentado": true,
   "crescimento": 19,
@@ -72,7 +72,7 @@
   "oportunidade": false
  },
  "chave catraca": {
-  "g_trends": 1.1002421307506054,
+  "g_trends": 1.1024558976132826,
   "interesse": 70,
   "sustentado": true,
   "crescimento": 10,
@@ -81,6 +81,15 @@
   "oportunidade": false
  },
  "esmerilhadeira": {
+  "g_trends": 1.0640887934121017,
+  "interesse": 79,
+  "sustentado": true,
+  "crescimento": 6,
+  "saturacao": null,
+  "score": 3,
+  "oportunidade": false
+ },
+ "kit brocas sds plus": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
@@ -90,12 +99,6 @@
   "g_trends": 0.3902439024390244,
   "interesse": 0,
   "sustentado": false,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "lanterna led de trabalho": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
