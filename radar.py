@@ -1,0 +1,119 @@
+"""Radar de produtos: em alta, mas ainda sem saturar (TikTok Shop BR)."""
+import os, json, glob, math, time, datetime as dt
+import yaml, pandas as pd
+from pytrends.request import TrendReq
+
+CFG = yaml.safe_load(open("config.yml", encoding="utf-8"))
+HOJE = dt.date.today().isoformat()
+MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
+KEY = os.getenv("ANTHROPIC_API_KEY")
+clip = lambda x, a=0, b=100: max(a, min(b, x))
+
+def parse_json(t):
+    i = min([x for x in (t.find("{"), t.find("[")) if x >= 0], default=-1)
+    j = max(t.rfind("}"), t.rfind("]"))
+    try:
+        return json.loads(t[i:j + 1]) if i >= 0 and j > i else None
+    except json.JSONDecodeError:
+        return None
+
+def claude(prompt, max_tokens=2000):
+    import anthropic
+    kw = dict(model=MODEL, max_tokens=max_tokens, messages=[{"role": "user", "content": prompt}],
+              tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 4}])
+    r = anthropic.Anthropic().messages.create(**kw)
+    return parse_json("".join(b.text for b in r.content if b.type == "text"))
+
+def descobrir(n):
+    p = (f"Hoje é {HOJE}. Pesquise na web e liste {n} produtos físicos (ferramentas, utilidades, gadgets de casa e obra) "
+         "que estão ganhando tração no TikTok Shop Brasil, ainda com poucos vendedores. "
+         "Responda SOMENTE um array JSON de strings curtas em português, sem inventar.")
+    r = claude(p, 1200)
+    return [x for x in r if isinstance(x, str)] if isinstance(r, list) else []
+
+def tendencias(palavras):
+    pt, out = TrendReq(hl="pt-BR", tz=180, retries=2, backoff_factor=1), {}
+    for kw in palavras:
+        try:
+            pt.build_payload([kw], timeframe="today 3-m", geo=CFG["geo"])
+            s = pt.interest_over_time()[kw].astype(float)
+            rec, base = s[-28:].mean(), s[:-28].mean()
+            out[kw] = {"g_trends": (rec + 1) / (base + 1), "interesse": round(rec), "sustentado": bool(rec >= 0.6 * s.max())}
+        except Exception as e:
+            print("trends falhou:", kw, e)
+        time.sleep(2)
+    return out
+
+def inbox():
+    """CSV do Kalodata/FastMoss em data/inbox. Colunas: produto,vendas_7d,vendas_30d,vendedores,criadores,preco"""
+    dfs = []
+    for f in glob.glob("data/inbox/*.csv"):
+        d = pd.read_csv(f, sep=None, engine="python")
+        d.columns = [c.strip().lower() for c in d.columns]
+        dfs.append(d)
+    out = {}
+    for d in dfs:
+        for _, r in d.iterrows():
+            nome = str(r.get("produto", "")).strip()
+            if not nome: continue
+            v7, v30, vend = (pd.to_numeric(r.get(c), errors="coerce") for c in ("vendas_7d", "vendas_30d", "vendedores"))
+            p = {"preco": r.get("preco"), "criadores": r.get("criadores")}
+            if pd.notna(v7) and pd.notna(v30): p["g_sales"] = (v7 * 30 / 7 + 1) / (v30 + 1)
+            if pd.notna(vend): p["sat"] = clip(math.log10(vend + 1) / math.log10(CFG["vendedores_saturado"] + 1) * 100)
+            p["vendedores"] = None if pd.isna(vend) else int(vend)
+            out[nome] = p
+    return out
+
+def pontuar(p):
+    g = [x for x in (p.get("g_trends"), p.get("g_sales")) if x is not None]
+    p["crescimento"] = round(clip((sum(g) / len(g) - 1) * 100)) if g else 0
+    sat = p.get("sat") if p.get("sat") is not None else p.get("sat_claude")
+    p["saturacao"] = None if sat is None else round(sat)
+    p["score"] = round(p["crescimento"] * (1 - (50 if sat is None else sat) / 100))
+    p["oportunidade"] = p["crescimento"] >= CFG["min_crescimento"] and (sat is None or sat <= CFG["max_saturacao"])
+
+def validar(nome, p):
+    dados = {k: p.get(k) for k in ("crescimento", "interesse", "vendedores", "criadores", "preco")}
+    prompt = (f"Você é analista de produtos do TikTok Shop Brasil. Hoje é {HOJE}. Produto: {nome}. Dados: {json.dumps(dados, default=str)}. "
+              "Pesquise na web e responda SOMENTE JSON: {\"saturacao\": 0-100 (100 = muitos vendedores/anúncios iguais), "
+              "\"concorrencia_tiktok_shop\": \"poucos|medio|muitos\", \"preco_sugerido_brl\": numero|null, \"margem\": \"baixa|ok|boa\", "
+              "\"riscos\": [\"...\"], \"angulo_anuncio\": \"...\", \"veredito\": \"testar|observar|evitar\", \"motivo\": \"...\"}. "
+              "Use null quando não souber. Não invente números.")
+    return claude(prompt) or {}
+
+def main():
+    itens = {k: {} for k in CFG["seeds"]}
+    if KEY and CFG.get("descobrir"):
+        for n in descobrir(CFG["descobrir"]): itens.setdefault(n, {"novo": True})
+    inb = inbox()
+    for k, v in inb.items(): itens.setdefault(k, {}).update(v)
+    alvo = list(itens)[:60]
+    for k, v in tendencias(alvo).items(): itens[k].update(v)
+    for p in itens.values(): pontuar(p)
+    rank = sorted(itens.items(), key=lambda kv: kv[1]["score"], reverse=True)
+    if KEY:
+        for nome, p in [kv for kv in rank if kv[1]["oportunidade"]][:CFG["validar_top"]]:
+            try:
+                p["claude"] = validar(nome, p)
+                if p["claude"].get("saturacao") is not None: p["sat_claude"] = p["claude"]["saturacao"]
+                pontuar(p)
+            except Exception as e:
+                print("claude falhou:", nome, e)
+        rank = sorted(itens.items(), key=lambda kv: kv[1]["score"], reverse=True)
+    json.dump(dict(rank), open("data/latest.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
+    L = [f"# Radar de produtos · {HOJE}", "", "Em alta e fora de saturação aparecem primeiro. Crescimento e saturação vão de 0 a 100.", "",
+         "| # | Produto | Cresc. | Satur. | Score | Veredito |", "|---|---|---|---|---|---|"]
+    for i, (n, p) in enumerate([kv for kv in rank if kv[1]["oportunidade"]][:15], 1):
+        c = p.get("claude", {})
+        L.append(f"| {i} | {n} | {p['crescimento']} | {p['saturacao'] if p['saturacao'] is not None else '?'} | {p['score']} | {c.get('veredito', '-')} |")
+    for n, p in rank:
+        c = p.get("claude")
+        if c and p["oportunidade"]:
+            L += ["", f"## {n}", f"- Concorrência no TikTok Shop: {c.get('concorrencia_tiktok_shop')} · margem: {c.get('margem')} · preço sugerido: {c.get('preco_sugerido_brl')}",
+                  f"- Ângulo de anúncio: {c.get('angulo_anuncio')}", f"- Riscos: {', '.join(c.get('riscos') or []) or '-'}", f"- {c.get('motivo')}"]
+    L += ["", "> Sem CSV em data/inbox, a saturação é só estimativa do Claude. Valide com seus próprios testes antes de escalar."]
+    open(f"reports/{HOJE}.md", "w", encoding="utf-8").write("\n".join(L))
+    print("\n".join(L[:30]))
+
+if __name__ == "__main__":
+    main()

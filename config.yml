@@ -1,0 +1,22 @@
+geo: BR
+# Produtos/ferramentas para vigiar (o Claude também descobre novos candidatos)
+seeds:
+  - espaçador e nivelador de piso
+  - kit brocas sds plus
+  - esmerilhadeira
+  - parafusadeira sem fio
+  - medidor a laser
+  - serra tico-tico
+  - lixadeira orbital
+  - mini serra elétrica sem fio
+  - organizador de ferramentas
+  - lanterna led de trabalho
+  - aspirador portátil
+  - chave catraca
+# Quantos candidatos novos o Claude procura por rodada (0 desliga)
+descobrir: 10
+# Regras de oportunidade
+min_crescimento: 30      # 0-100 (100 = demanda dobrou)
+max_saturacao: 60        # 0-100 (100 = mercado cheio)
+vendedores_saturado: 200 # nº de vendedores que consideramos 100% saturado
+validar_top: 8           # quantos o Claude valida com busca na web
