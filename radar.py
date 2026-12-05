@@ -8,6 +8,11 @@ HOJE = dt.date.today().isoformat()
 MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
 KEY = os.getenv("ANTHROPIC_API_KEY")
 clip = lambda x, a=0, b=100: max(a, min(b, x))
+for d in ("data/inbox", "reports"): os.makedirs(d, exist_ok=True)
+
+def num(x):
+    try: return float(x)
+    except (TypeError, ValueError): return float("nan")
 
 def parse_json(t):
     i = min([x for x in (t.find("{"), t.find("[")) if x >= 0], default=-1)
@@ -32,12 +37,15 @@ def descobrir(n):
     return [x for x in r if isinstance(x, str)] if isinstance(r, list) else []
 
 def tendencias(palavras):
-    pt, out = TrendReq(hl="pt-BR", tz=180, retries=2, backoff_factor=1), {}
+    out = {}
+    try: pt = TrendReq(hl="pt-BR", tz=180)
+    except Exception as e:
+        print("Trends indisponivel:", e); return out
     for kw in palavras:
         try:
             pt.build_payload([kw], timeframe="today 3-m", geo=CFG["geo"])
             s = pt.interest_over_time()[kw].astype(float)
-            rec, base = s[-28:].mean(), s[:-28].mean()
+            rec, base = s.iloc[-28:].mean(), s.iloc[:-28].mean()
             out[kw] = {"g_trends": (rec + 1) / (base + 1), "interesse": round(rec), "sustentado": bool(rec >= 0.6 * s.max())}
         except Exception as e:
             print("trends falhou:", kw, e)
@@ -56,7 +64,7 @@ def inbox():
         for _, r in d.iterrows():
             nome = str(r.get("produto", "")).strip()
             if not nome: continue
-            v7, v30, vend = (pd.to_numeric(r.get(c), errors="coerce") for c in ("vendas_7d", "vendas_30d", "vendedores"))
+            v7, v30, vend = (num(r.get(c)) for c in ("vendas_7d", "vendas_30d", "vendedores"))
             p = {"preco": r.get("preco"), "criadores": r.get("criadores")}
             if pd.notna(v7) and pd.notna(v30): p["g_sales"] = (v7 * 30 / 7 + 1) / (v30 + 1)
             if pd.notna(vend): p["sat"] = clip(math.log10(vend + 1) / math.log10(CFG["vendedores_saturado"] + 1) * 100)
@@ -66,10 +74,10 @@ def inbox():
 
 def pontuar(p):
     g = [x for x in (p.get("g_trends"), p.get("g_sales")) if x is not None]
-    p["crescimento"] = round(clip((sum(g) / len(g) - 1) * 100)) if g else 0
+    p["crescimento"] = int(round(clip((sum(g) / len(g) - 1) * 100))) if g else 0
     sat = p.get("sat") if p.get("sat") is not None else p.get("sat_claude")
-    p["saturacao"] = None if sat is None else round(sat)
-    p["score"] = round(p["crescimento"] * (1 - (50 if sat is None else sat) / 100))
+    p["saturacao"] = None if sat is None else int(round(sat))
+    p["score"] = int(round(p["crescimento"] * (1 - (50 if sat is None else sat) / 100)))
     p["oportunidade"] = p["crescimento"] >= CFG["min_crescimento"] and (sat is None or sat <= CFG["max_saturacao"])
 
 def validar(nome, p):
@@ -82,9 +90,12 @@ def validar(nome, p):
     return claude(prompt) or {}
 
 def main():
-    itens = {k: {} for k in CFG["seeds"]}
+    itens = {k: {} for k in CFG.get("seeds", [])}
     if KEY and CFG.get("descobrir"):
-        for n in descobrir(CFG["descobrir"]): itens.setdefault(n, {"novo": True})
+        try:
+            for n in descobrir(CFG["descobrir"]): itens.setdefault(n, {"novo": True})
+        except Exception as e:
+            print("Descoberta com Claude falhou (segue sem ela):", repr(e))
     inb = inbox()
     for k, v in inb.items(): itens.setdefault(k, {}).update(v)
     alvo = list(itens)[:60]
