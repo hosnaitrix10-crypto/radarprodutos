@@ -1,0 +1,86 @@
+{
+ "kit brocas sds plus": {
+  "g_trends": 7.821428571428571,
+  "interesse": 7,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true
+ },
+ "espaçador e nivelador de piso": {
+  "g_trends": 1.9,
+  "interesse": 4,
+  "sustentado": false,
+  "crescimento": 90,
+  "saturacao": null,
+  "score": 45,
+  "oportunidade": true
+ },
+ "aspirador portátil": {
+  "g_trends": 1.2841259459964496,
+  "interesse": 60,
+  "sustentado": true,
+  "crescimento": 28,
+  "saturacao": null,
+  "score": 14,
+  "oportunidade": false
+ },
+ "chave catraca": {
+  "g_trends": 1.099688689034936,
+  "interesse": 70,
+  "sustentado": true,
+  "crescimento": 10,
+  "saturacao": null,
+  "score": 5,
+  "oportunidade": false
+ },
+ "esmerilhadeira": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "parafusadeira sem fio": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "medidor a laser": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "serra tico-tico": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "lixadeira orbital": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "mini serra elétrica sem fio": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "organizador de ferramentas": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "lanterna led de trabalho": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ }
+}
