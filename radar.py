@@ -7,6 +7,7 @@ CFG = yaml.safe_load(open("config.yml", encoding="utf-8"))
 HOJE = dt.date.today().isoformat()
 MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
 KEY = os.getenv("ANTHROPIC_API_KEY")
+DIAG = []
 clip = lambda x, a=0, b=100: max(a, min(b, x))
 for d in ("data/inbox", "reports"): os.makedirs(d, exist_ok=True)
 
@@ -24,10 +25,22 @@ def parse_json(t):
 
 def claude(prompt, max_tokens=2000):
     import anthropic
-    kw = dict(model=MODEL, max_tokens=max_tokens, messages=[{"role": "user", "content": prompt}],
-              tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 4}])
-    r = anthropic.Anthropic().messages.create(**kw)
-    return parse_json("".join(b.text for b in r.content if b.type == "text"))
+    cli = anthropic.Anthropic()
+    web = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 4}]
+    for model in dict.fromkeys([MODEL, "claude-sonnet-4-6"]):
+        for tools in (web, []):
+            try:
+                kw = dict(model=model, max_tokens=max_tokens, messages=[{"role": "user", "content": prompt}])
+                if tools: kw["tools"] = tools
+                r = cli.messages.create(**kw)
+                txt = "".join(b.text for b in r.content if b.type == "text")
+                res = parse_json(txt)
+                if res is None: DIAG.append(f"resposta sem JSON ({model}): {txt[:120]!r}")
+                elif not tools: DIAG.append("busca web indisponivel na conta da API: estimativa sem web")
+                return res
+            except Exception as e:
+                DIAG.append(f"{model}{' sem web' if not tools else ''}: {type(e).__name__}: {str(e)[:200]}")
+    return None
 
 def descobrir(n):
     p = (f"Hoje é {HOJE}. Pesquise na web e liste {n} produtos físicos (ferramentas, utilidades, gadgets de casa e obra) "
@@ -122,6 +135,8 @@ def main():
         if c and p["oportunidade"]:
             L += ["", f"## {n}", f"- Concorrência no TikTok Shop: {c.get('concorrencia_tiktok_shop')} · margem: {c.get('margem')} · preço sugerido: {c.get('preco_sugerido_brl')}",
                   f"- Ângulo de anúncio: {c.get('angulo_anuncio')}", f"- Riscos: {', '.join(c.get('riscos') or []) or '-'}", f"- {c.get('motivo')}"]
+    if not KEY: L += ["", "> ⚠️ ANTHROPIC_API_KEY não chegou ao script (secret vazio ou com nome diferente)."]
+    for d in sorted(set(DIAG))[:6]: L.append("> ⚠️ Claude: " + d)
     L += ["", "> Sem CSV em data/inbox, a saturação é só estimativa do Claude. Valide com seus próprios testes antes de escalar."]
     open(f"reports/{HOJE}.md", "w", encoding="utf-8").write("\n".join(L))
     print("\n".join(L[:30]))
