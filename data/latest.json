@@ -1,6 +1,6 @@
 {
  "parafusadeira sem fio": {
-  "g_trends": 4.010143702451394,
+  "g_trends": 3.538977993286087,
   "interesse": 20,
   "sustentado": false,
   "crescimento": 100,
@@ -9,8 +9,8 @@
   "oportunidade": true
  },
  "medidor a laser": {
-  "g_trends": 2.4668989547038325,
-  "interesse": 5,
+  "g_trends": 37.82142857142857,
+  "interesse": 37,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -18,8 +18,8 @@
   "oportunidade": true
  },
  "serra tico-tico": {
-  "g_trends": 4.73469387755102,
-  "interesse": 28,
+  "g_trends": 3.049098474341193,
+  "interesse": 24,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -27,8 +27,8 @@
   "oportunidade": true
  },
  "organizador de ferramentas": {
-  "g_trends": 7.16376306620209,
-  "interesse": 17,
+  "g_trends": 6.494773519163763,
+  "interesse": 16,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -36,39 +36,39 @@
   "oportunidade": true
  },
  "aspirador portátil": {
-  "g_trends": 1.2730749498624132,
-  "interesse": 60,
+  "g_trends": 1.259645464025026,
+  "interesse": 58,
   "sustentado": false,
-  "crescimento": 27,
+  "crescimento": 26,
   "saturacao": null,
-  "score": 14,
+  "score": 13,
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 1.1665773586253705,
-  "interesse": 72,
+  "g_trends": 1.1862869041421877,
+  "interesse": 70,
   "sustentado": true,
-  "crescimento": 17,
+  "crescimento": 19,
   "saturacao": null,
-  "score": 8,
-  "oportunidade": false
- },
- "chave catraca": {
-  "g_trends": 1.1034281333284655,
-  "interesse": 66,
-  "sustentado": true,
-  "crescimento": 10,
-  "saturacao": null,
-  "score": 5,
+  "score": 10,
   "oportunidade": false
  },
  "esmerilhadeira": {
-  "g_trends": 1.0465116279069768,
-  "interesse": 78,
+  "g_trends": 1.065597667638484,
+  "interesse": 77,
   "sustentado": true,
-  "crescimento": 5,
+  "crescimento": 7,
   "saturacao": null,
-  "score": 2,
+  "score": 4,
+  "oportunidade": false
+ },
+ "chave catraca": {
+  "g_trends": 1.0857825567502988,
+  "interesse": 70,
+  "sustentado": true,
+  "crescimento": 9,
+  "saturacao": null,
+  "score": 4,
   "oportunidade": false
  },
  "espaçador e nivelador de piso": {
@@ -84,6 +84,9 @@
   "oportunidade": false
  },
  "mini serra elétrica sem fio": {
+  "g_trends": 0.3902439024390244,
+  "interesse": 0,
+  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
