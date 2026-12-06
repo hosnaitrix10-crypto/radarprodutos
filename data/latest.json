@@ -4,27 +4,13 @@
   "interesse": 4,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 35,
-  "score": 65,
+  "saturacao": null,
+  "score": 50,
   "oportunidade": true,
-  "claude": {
-   "saturacao": 35,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 79.9,
-   "margem": "ok",
-   "riscos": [
-    "Volume e peso dos pacotes impactando o custo logístico",
-    "Qualidade do plástico (quebras indevidas podem gerar alta taxa de devolução e avaliações negativas)",
-    "Público de construção civil habituado a comprar em depósitos locais ou marketplaces consolidados"
-   ],
-   "angulo_anuncio": "Vídeo satisfatório de assentamento de porcelanato comparando o piso com dente vs piso perfeitamente nivelado, enfatizando facilidade de uso mesmo para iniciantes.",
-   "veredito": "testar",
-   "motivo": "Vídeos de reforma e nivelamento de pisos têm altíssima retenção orgânica e apelo visual no TikTok, com pouca concorrência estruturada vendendo kits prontos no TikTok Shop Brasil."
-  },
-  "sat_claude": 35
+  "claude": {}
  },
  "parafusadeira sem fio": {
-  "g_trends": 3.580952380952381,
+  "g_trends": 3.5428571428571427,
   "interesse": 22,
   "sustentado": false,
   "crescimento": 100,
@@ -34,7 +20,7 @@
   "claude": {}
  },
  "medidor a laser": {
-  "g_trends": 32.85714285714286,
+  "g_trends": 33.17857142857143,
   "interesse": 32,
   "sustentado": false,
   "crescimento": 100,
@@ -43,8 +29,18 @@
   "oportunidade": true,
   "claude": {}
  },
+ "mini serra elétrica sem fio": {
+  "g_trends": 4.571428571428571,
+  "interesse": 4,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true,
+  "claude": {}
+ },
  "organizador de ferramentas": {
-  "g_trends": 4.347569955817378,
+  "g_trends": 4.265095729013255,
   "interesse": 12,
   "sustentado": false,
   "crescimento": 100,
@@ -63,40 +59,18 @@
   "oportunidade": true,
   "claude": {}
  },
- "Gabarito duplicador de contorno multifuncional": {
-  "novo": true,
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "oportunidade": true,
-  "claude": {}
- },
- "Mini parafusadeira elétrica de precisão portátil": {
-  "novo": true,
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "oportunidade": true,
-  "claude": {}
- },
  "serra tico-tico": {
-  "g_trends": 1.7413533834586465,
+  "g_trends": 1.7654135338345867,
   "interesse": 20,
   "sustentado": false,
-  "crescimento": 74,
+  "crescimento": 77,
   "saturacao": null,
-  "score": 37,
+  "score": 38,
   "oportunidade": true,
   "claude": {}
  },
  "aspirador portátil": {
-  "g_trends": 1.2878664689846477,
+  "g_trends": 1.2916269311462902,
   "interesse": 59,
   "sustentado": false,
   "crescimento": 29,
@@ -114,7 +88,7 @@
   "oportunidade": false
  },
  "chave catraca": {
-  "g_trends": 1.109864387887795,
+  "g_trends": 1.1104588519412966,
   "interesse": 66,
   "sustentado": true,
   "crescimento": 11,
@@ -123,7 +97,7 @@
   "oportunidade": false
  },
  "esmerilhadeira": {
-  "g_trends": 1.0683440183863555,
+  "g_trends": 1.068827869843958,
   "interesse": 78,
   "sustentado": true,
   "crescimento": 7,
@@ -140,69 +114,74 @@
   "score": 0,
   "oportunidade": false
  },
- "mini serra elétrica sem fio": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Trena laser digital multifuncional 3 em 1": {
+ "Gabarito duplicador de contornos": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "oportunidade": false
  },
- "Mini motosserra portátil recarregável": {
+ "Chave multifuncional 8 em 1 para pias": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Nível laser 360 autonivelante": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Trena digital a laser recarregável": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Kit raspador e aplicador de silicone 3 em 1": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Mini motosserra portátil a bateria": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Caneta detectora de tensão sem contato": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Adaptador rebitador para parafusadeira": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Detector digital de vigas e canos na parede": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Esquadro multifuncional com gabarito de perfuração": {
   "novo": true,
   "g_trends": 0.3902439024390244,
   "interesse": 0,
   "sustentado": false,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Nível laser 360 graus autonivelante": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Caneta detectora de tensão sem contato com display": {
-  "novo": true,
-  "g_trends": 0.3902439024390244,
-  "interesse": 0,
-  "sustentado": false,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Pistola pulverizadora de pintura elétrica sem fio": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Kit raspador e aplicador de silicone calafetagem 3 em 1": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Compressor de ar portátil recarregável com display digital": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Esguicho bocal de alta pressão para mangueira": {
-  "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
