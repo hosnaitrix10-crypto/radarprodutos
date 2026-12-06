@@ -44,7 +44,14 @@ def gemini_models():
             v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
             c.append((-(float(v.group(1)) if v else 0), "preview" in n or "exp" in n, "lite" in n, n))
     out = (["gemini-flash-latest"] if "gemini-flash-latest" in names else []) + [x[3] for x in sorted(c)]
-    return (out or ["gemini-flash-latest"])[:4]
+    return (out or ["gemini-flash-latest"])[:6]
+
+def err_txt(e):
+    import re
+    body = e.read().decode(errors="ignore") if hasattr(e, "read") else str(e)
+    q = sorted(set(re.findall(r'"quotaId":\s*"([^"]+)"', body)))
+    m = re.search(r'"message":\s*"([^"]{0,110})', body)
+    return (m.group(1) if m else body[:110]) + (" | cota: " + ", ".join(q) if q else "")
 
 def gemini(prompt):
     import urllib.request
@@ -52,22 +59,25 @@ def gemini(prompt):
     if GM["models"] is None: GM["models"] = gemini_models()
     for model in GM["models"]:
         for tools in ([None] if GM["noweb"] else [[{"google_search": {}}], None]):
-            body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}]}
+            body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": {"maxOutputTokens": 4096}}
             if tools: body["tools"] = tools
-            req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                                         data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": GKEY})
-            try:
-                r = json.load(urllib.request.urlopen(req, timeout=90))
-                txt = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
-                time.sleep(7)  # respeita o limite por minuto do plano gratuito
-                GM["models"] = [model]
-                if not tools: GM["noweb"] = True; DIAG.append(f"Gemini {model} sem busca web (cota ou plano): estimativa sem web")
-                res = parse_json(txt)
-                if res is None: DIAG.append(f"Gemini {model}: resposta sem JSON {txt[:100]!r}")
-                return res
-            except Exception as e:
-                det = e.read().decode()[:160] if hasattr(e, "read") else str(e)[:160]
-                DIAG.append(f"Gemini {model}{' sem web' if not tools else ''}: {type(e).__name__} {det}")
+            for tentativa in (1, 2):
+                req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                             data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": GKEY})
+                try:
+                    r = json.load(urllib.request.urlopen(req, timeout=120))
+                    txt = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
+                    time.sleep(7)  # respeita o limite por minuto do plano gratuito
+                    GM["models"] = [model]
+                    if not tools: GM["noweb"] = True; DIAG.append(f"Gemini {model} sem busca web (cota ou plano): estimativa sem web")
+                    res = parse_json(txt)
+                    if res is None: DIAG.append(f"Gemini {model}: resposta sem JSON {txt[:100]!r}")
+                    return res
+                except Exception as e:
+                    DIAG.append(f"Gemini {model}{' sem web' if not tools else ''}: {type(e).__name__} {err_txt(e)}")
+                    if "timed out" in str(e) and tentativa == 1: continue
+                    if tools and getattr(e, "code", None) in (400, 403, 429): GM["noweb"] = True
+                    break
     GM["dead"] = True
     return None
 
