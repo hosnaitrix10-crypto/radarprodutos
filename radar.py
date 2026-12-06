@@ -7,6 +7,7 @@ CFG = yaml.safe_load(open("config.yml", encoding="utf-8"))
 HOJE = dt.date.today().isoformat()
 MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
 KEY = os.getenv("ANTHROPIC_API_KEY")
+GKEY = os.getenv("GEMINI_API_KEY")
 DIAG = []
 clip = lambda x, a=0, b=100: max(a, min(b, x))
 for d in ("data/inbox", "reports"): os.makedirs(d, exist_ok=True)
@@ -23,7 +24,32 @@ def parse_json(t):
     except json.JSONDecodeError:
         return None
 
+def gemini(prompt):
+    import urllib.request
+    for model in dict.fromkeys([os.getenv("GEMINI_MODEL", "gemini-2.5-flash"), "gemini-2.5-flash-lite"]):
+        for tools in ([{"google_search": {}}], None):
+            body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}]}
+            if tools: body["tools"] = tools
+            req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                         data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": GKEY})
+            try:
+                r = json.load(urllib.request.urlopen(req, timeout=90))
+                txt = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
+                time.sleep(7)  # respeita o limite por minuto do plano gratuito
+                res = parse_json(txt)
+                if res is None: DIAG.append(f"Gemini {model}: resposta sem JSON {txt[:100]!r}")
+                elif not tools: DIAG.append("Gemini sem busca web (cota ou plano): estimativa sem web")
+                return res
+            except Exception as e:
+                det = e.read().decode()[:160] if hasattr(e, "read") else str(e)[:160]
+                DIAG.append(f"Gemini {model}{' sem web' if not tools else ''}: {type(e).__name__} {det}")
+    return None
+
 def claude(prompt, max_tokens=2000):
+    if GKEY:
+        r = gemini(prompt)
+        if r is not None or not KEY: return r
+    if not KEY: return None
     import anthropic
     cli = anthropic.Anthropic()
     web = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 4}]
@@ -104,7 +130,7 @@ def validar(nome, p):
 
 def main():
     itens = {k: {} for k in CFG.get("seeds", [])}
-    if KEY and CFG.get("descobrir"):
+    if (KEY or GKEY) and CFG.get("descobrir"):
         try:
             for n in descobrir(CFG["descobrir"]): itens.setdefault(n, {"novo": True})
         except Exception as e:
@@ -115,7 +141,7 @@ def main():
     for k, v in tendencias(alvo).items(): itens[k].update(v)
     for p in itens.values(): pontuar(p)
     rank = sorted(itens.items(), key=lambda kv: kv[1]["score"], reverse=True)
-    if KEY:
+    if KEY or GKEY:
         for nome, p in [kv for kv in rank if kv[1]["oportunidade"]][:CFG["validar_top"]]:
             try:
                 p["claude"] = validar(nome, p)
@@ -135,7 +161,7 @@ def main():
         if c and p["oportunidade"]:
             L += ["", f"## {n}", f"- Concorrência no TikTok Shop: {c.get('concorrencia_tiktok_shop')} · margem: {c.get('margem')} · preço sugerido: {c.get('preco_sugerido_brl')}",
                   f"- Ângulo de anúncio: {c.get('angulo_anuncio')}", f"- Riscos: {', '.join(c.get('riscos') or []) or '-'}", f"- {c.get('motivo')}"]
-    if not KEY: L += ["", "> ⚠️ ANTHROPIC_API_KEY não chegou ao script (secret vazio ou com nome diferente)."]
+    if not (KEY or GKEY): L += ["", "> ⚠️ Nenhuma chave de IA chegou ao script (GEMINI_API_KEY ou ANTHROPIC_API_KEY): secret vazio ou com nome diferente."]
     for d in sorted(set(DIAG))[:6]: L.append("> ⚠️ Claude: " + d)
     L += ["", "> Sem CSV em data/inbox, a saturação é só estimativa do Claude. Valide com seus próprios testes antes de escalar."]
     open(f"reports/{HOJE}.md", "w", encoding="utf-8").write("\n".join(L))
