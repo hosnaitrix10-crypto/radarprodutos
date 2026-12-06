@@ -76,7 +76,9 @@ def gemini(prompt):
                 except Exception as e:
                     DIAG.append(f"Gemini {model}{' sem web' if not tools else ''}: {type(e).__name__} {err_txt(e)}")
                     if "timed out" in str(e) and tentativa == 1: continue
-                    if tools and getattr(e, "code", None) in (400, 403, 429): GM["noweb"] = True
+                    code = getattr(e, "code", None)
+                    if tools and code in (400, 403, 429): GM["noweb"] = True; break
+                    if code in (429, 503) and tentativa == 1: time.sleep(30); continue
                     break
     GM["dead"] = True
     return None
@@ -155,14 +157,16 @@ def pontuar(p):
     p["score"] = int(round(p["crescimento"] * (1 - (50 if sat is None else sat) / 100)))
     p["oportunidade"] = p["crescimento"] >= CFG["min_crescimento"] and (sat is None or sat <= CFG["max_saturacao"])
 
-def validar(nome, p):
-    dados = {k: p.get(k) for k in ("crescimento", "interesse", "vendedores", "criadores", "preco")}
-    prompt = (f"Você é analista de produtos do TikTok Shop Brasil. Hoje é {HOJE}. Produto: {nome}. Dados: {json.dumps(dados, default=str)}. "
-              "Pesquise na web e responda SOMENTE JSON: {\"saturacao\": 0-100 (100 = muitos vendedores/anúncios iguais), "
+def validar_lote(top):
+    itens = [{"produto": n, **{k: p.get(k) for k in ("crescimento", "interesse", "vendedores", "criadores", "preco")}} for n, p in top]
+    prompt = (f"Você é analista de produtos do TikTok Shop Brasil. Hoje é {HOJE}. Analise estes produtos: {json.dumps(itens, ensure_ascii=False, default=str)}. "
+              "Pesquise na web se puder. Responda SOMENTE um array JSON, um objeto por produto, na mesma ordem, cada um com: "
+              "{\"produto\": igual ao recebido, \"saturacao\": 0-100 (100 = muitos vendedores/anúncios iguais), "
               "\"concorrencia_tiktok_shop\": \"poucos|medio|muitos\", \"preco_sugerido_brl\": numero|null, \"margem\": \"baixa|ok|boa\", "
               "\"riscos\": [\"...\"], \"angulo_anuncio\": \"...\", \"veredito\": \"testar|observar|evitar\", \"motivo\": \"...\"}. "
               "Use null quando não souber. Não invente números.")
-    return claude(prompt) or {}
+    r = claude(prompt, 4000)
+    return {str(x.get("produto", "")).strip().lower(): x for x in r if isinstance(x, dict)} if isinstance(r, list) else {}
 
 def main():
     itens = {k: {} for k in CFG.get("seeds", [])}
@@ -178,13 +182,17 @@ def main():
     for p in itens.values(): pontuar(p)
     rank = sorted(itens.items(), key=lambda kv: kv[1]["score"], reverse=True)
     if KEY or GKEY:
-        for nome, p in [kv for kv in rank if kv[1]["oportunidade"]][:CFG["validar_top"]]:
-            try:
-                p["claude"] = validar(nome, p)
-                if p["claude"].get("saturacao") is not None: p["sat_claude"] = p["claude"]["saturacao"]
+        top = [kv for kv in rank if kv[1]["oportunidade"]][:CFG["validar_top"]]
+        try:
+            res = validar_lote(top)
+        except Exception as e:
+            res = {}; DIAG.append(f"validacao em lote falhou: {type(e).__name__}")
+        for nome, p in top:
+            c = res.get(nome.strip().lower())
+            if c:
+                p["claude"] = c
+                if c.get("saturacao") is not None: p["sat_claude"] = c["saturacao"]
                 pontuar(p)
-            except Exception as e:
-                print("claude falhou:", nome, e)
         rank = sorted(itens.items(), key=lambda kv: kv[1]["score"], reverse=True)
     json.dump(dict(rank), open("data/latest.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
     L = [f"# Radar de produtos · {HOJE}", "", "Em alta e fora de saturação aparecem primeiro. Crescimento e saturação vão de 0 a 100.", "",
