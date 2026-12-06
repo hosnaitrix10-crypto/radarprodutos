@@ -1,34 +1,7 @@
 {
  "parafusadeira sem fio": {
-  "g_trends": 2.77039586919105,
-  "interesse": 17,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "oportunidade": true
- },
- "serra tico-tico": {
-  "g_trends": 2.2026693030153237,
-  "interesse": 19,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "oportunidade": true
- },
- "mini serra elétrica sem fio": {
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "oportunidade": true
- },
- "organizador de ferramentas": {
-  "g_trends": 6.188153310104529,
-  "interesse": 15,
+  "g_trends": 4.010143702451394,
+  "interesse": 20,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -36,26 +9,62 @@
   "oportunidade": true
  },
  "medidor a laser": {
-  "g_trends": 1.951219512195122,
-  "interesse": 4,
+  "g_trends": 2.4668989547038325,
+  "interesse": 5,
   "sustentado": false,
-  "crescimento": 95,
+  "crescimento": 100,
   "saturacao": null,
-  "score": 48,
+  "score": 50,
   "oportunidade": true
  },
- "lixadeira orbital": {
-  "g_trends": 1.1848717270563343,
-  "interesse": 69,
-  "sustentado": true,
-  "crescimento": 18,
+ "serra tico-tico": {
+  "g_trends": 4.73469387755102,
+  "interesse": 28,
+  "sustentado": false,
+  "crescimento": 100,
   "saturacao": null,
-  "score": 9,
+  "score": 50,
+  "oportunidade": true
+ },
+ "organizador de ferramentas": {
+  "g_trends": 7.16376306620209,
+  "interesse": 17,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true
+ },
+ "aspirador portátil": {
+  "g_trends": 1.2730749498624132,
+  "interesse": 60,
+  "sustentado": false,
+  "crescimento": 27,
+  "saturacao": null,
+  "score": 14,
+  "oportunidade": false
+ },
+ "lixadeira orbital": {
+  "g_trends": 1.1665773586253705,
+  "interesse": 72,
+  "sustentado": true,
+  "crescimento": 17,
+  "saturacao": null,
+  "score": 8,
+  "oportunidade": false
+ },
+ "chave catraca": {
+  "g_trends": 1.1034281333284655,
+  "interesse": 66,
+  "sustentado": true,
+  "crescimento": 10,
+  "saturacao": null,
+  "score": 5,
   "oportunidade": false
  },
  "esmerilhadeira": {
-  "g_trends": 1.0466165413533834,
-  "interesse": 77,
+  "g_trends": 1.0465116279069768,
+  "interesse": 78,
   "sustentado": true,
   "crescimento": 5,
   "saturacao": null,
@@ -63,36 +72,24 @@
   "oportunidade": false
  },
  "espaçador e nivelador de piso": {
-  "g_trends": 0.2807017543859649,
-  "interesse": 0,
-  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "oportunidade": false
  },
  "kit brocas sds plus": {
-  "g_trends": 0.3902439024390244,
-  "interesse": 0,
-  "sustentado": false,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "mini serra elétrica sem fio": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "oportunidade": false
  },
  "lanterna led de trabalho": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "aspirador portátil": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "chave catraca": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
