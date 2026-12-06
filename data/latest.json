@@ -1,112 +1,231 @@
 {
+ "medidor a laser": {
+  "g_trends": 38.392857142857146,
+  "interesse": 37,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 40,
+  "score": 60,
+  "oportunidade": true,
+  "claude": {
+   "produto": "medidor a laser",
+   "saturacao": 40,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 99.9,
+   "margem": "boa",
+   "riscos": [
+    "Produto tecnológico que pode gerar dúvidas de manuseio no pós-venda",
+    "Necessidade de clara explicação das funcionalidades"
+   ],
+   "angulo_anuncio": "Comparação visual entre medir um ambiente grande com fita métrica tradicional versus um clique com laser.",
+   "veredito": "testar",
+   "motivo": "Maior índice de interesse do grupo (37) e concorrência ainda baixa no TikTok Shop, excelente oportunidade."
+  },
+  "sat_claude": 40
+ },
+ "kit brocas sds plus": {
+  "g_trends": 4.571428571428571,
+  "interesse": 4,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 50,
+  "score": 50,
+  "oportunidade": true,
+  "claude": {
+   "produto": "kit brocas sds plus",
+   "saturacao": 50,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 69.9,
+   "margem": "boa",
+   "riscos": [
+    "Concorrência forte de marcas tradicionais de ferramentas em marketplaces consolidados",
+    "Variação de qualidade percebida pelo consumidor"
+   ],
+   "angulo_anuncio": "Teste de resistência e perfuração em concreto duro comparando com brocas comuns.",
+   "veredito": "observar",
+   "motivo": "Interesse ainda inicial na plataforma, mas com bom potencial para nicho de construção e reforma."
+  },
+  "sat_claude": 50
+ },
+ "organizador de ferramentas": {
+  "g_trends": 4.913823019086177,
+  "interesse": 18,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 50,
+  "score": 50,
+  "oportunidade": true,
+  "claude": {
+   "produto": "organizador de ferramentas",
+   "saturacao": 50,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 59.9,
+   "margem": "boa",
+   "riscos": [
+    "Volume físico pode encarecer o frete",
+    "Sensibilidade a preço em modelos plásticos simples"
+   ],
+   "angulo_anuncio": "Antes e depois de uma oficina ou porta-malas bagunçado versus perfeitamente organizado.",
+   "veredito": "observar",
+   "motivo": "Bom crescimento, mas requer validação da relação custo de frete versus preço de venda."
+  },
+  "sat_claude": 50
+ },
  "espaçador e nivelador de piso": {
   "g_trends": 4.571428571428571,
   "interesse": 4,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
+  "saturacao": 60,
+  "score": 40,
   "oportunidade": true,
-  "claude": {}
- },
- "parafusadeira sem fio": {
-  "g_trends": 3.5428571428571427,
-  "interesse": 22,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "oportunidade": true,
-  "claude": {}
- },
- "medidor a laser": {
-  "g_trends": 33.17857142857143,
-  "interesse": 32,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "oportunidade": true,
-  "claude": {}
- },
- "mini serra elétrica sem fio": {
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "oportunidade": true,
-  "claude": {}
- },
- "organizador de ferramentas": {
-  "g_trends": 4.265095729013255,
-  "interesse": 12,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "oportunidade": true,
-  "claude": {}
+  "claude": {
+   "produto": "espaçador e nivelador de piso",
+   "saturacao": 60,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 39.9,
+   "margem": "boa",
+   "riscos": [
+    "Baixo ticket médio exige alto volume de vendas",
+    "Frete pode encarecer o produto em relação ao valor de face"
+   ],
+   "angulo_anuncio": "Mostre a facilidade e rapidez de deixar o piso perfeitamente nivelado sem experiência profissional.",
+   "veredito": "testar",
+   "motivo": "Produto de alta utilidade prática com forte apelo visual para vídeos do tipo 'faça você mesmo' (DIY)."
+  },
+  "sat_claude": 60
  },
  "lanterna led de trabalho": {
   "g_trends": 4.571428571428571,
   "interesse": 4,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
+  "saturacao": 60,
+  "score": 40,
   "oportunidade": true,
-  "claude": {}
+  "claude": {
+   "produto": "lanterna led de trabalho",
+   "saturacao": 60,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 49.9,
+   "margem": "boa",
+   "riscos": [
+    "Muitos similares genéricos no mercado",
+    "Dependência de especificações reais de bateria e lumens"
+   ],
+   "angulo_anuncio": "Iluminando locais escuros e de difícil acesso em manutenções automotivas ou obras residenciais.",
+   "veredito": "testar",
+   "motivo": "Produto leve, de impulso, com forte apelo visual em demonstrações noturnas ou em ambientes fechados."
+  },
+  "sat_claude": 60
  },
  "serra tico-tico": {
-  "g_trends": 1.7654135338345867,
-  "interesse": 20,
+  "g_trends": 1.9028475711892798,
+  "interesse": 17,
   "sustentado": false,
-  "crescimento": 77,
-  "saturacao": null,
-  "score": 38,
-  "oportunidade": true,
-  "claude": {}
+  "crescimento": 90,
+  "saturacao": 70,
+  "score": 27,
+  "oportunidade": false,
+  "claude": {
+   "produto": "serra tico-tico",
+   "saturacao": 70,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 149.9,
+   "margem": "ok",
+   "riscos": [
+    "Ticket mais alto exige maior confiança do comprador",
+    "Riscos associados ao uso incorreto de ferramentas de corte"
+   ],
+   "angulo_anuncio": "Cortando formas complexas em madeira com precisão e facilidade para projetos artesanais.",
+   "veredito": "observar",
+   "motivo": "Bom interesse (17) e crescimento consistente, ideal para criadores focados em marcenaria e DIY."
+  },
+  "sat_claude": 70
+ },
+ "parafusadeira sem fio": {
+  "g_trends": 4.963855421686747,
+  "interesse": 25,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 85,
+  "score": 15,
+  "oportunidade": false,
+  "claude": {
+   "produto": "parafusadeira sem fio",
+   "saturacao": 85,
+   "concorrencia_tiktok_shop": "muitos",
+   "preco_sugerido_brl": 119.9,
+   "margem": "ok",
+   "riscos": [
+    "Alta saturação de mercado e marcas dominantes",
+    "Logística complexa devido ao peso e presença de bateria"
+   ],
+   "angulo_anuncio": "Demonstrar versatilidade na montagem de móveis e reparos rápidos em casa sem esforço.",
+   "veredito": "testar",
+   "motivo": "Alto interesse do público (25), excelente para demonstração prática em vídeos curtos, apesar da concorrência."
+  },
+  "sat_claude": 85
  },
  "aspirador portátil": {
-  "g_trends": 1.2916269311462902,
-  "interesse": 59,
+  "g_trends": 1.2325516210408298,
+  "interesse": 58,
   "sustentado": false,
-  "crescimento": 29,
+  "crescimento": 23,
   "saturacao": null,
-  "score": 14,
+  "score": 12,
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 1.209045780474352,
-  "interesse": 68,
+  "g_trends": 1.1890071303163854,
+  "interesse": 73,
   "sustentado": true,
-  "crescimento": 21,
+  "crescimento": 19,
   "saturacao": null,
   "score": 10,
   "oportunidade": false
  },
- "chave catraca": {
-  "g_trends": 1.1104588519412966,
-  "interesse": 66,
-  "sustentado": true,
-  "crescimento": 11,
-  "saturacao": null,
-  "score": 6,
-  "oportunidade": false
- },
  "esmerilhadeira": {
-  "g_trends": 1.068827869843958,
-  "interesse": 78,
+  "g_trends": 1.0776210913549968,
+  "interesse": 77,
   "sustentado": true,
-  "crescimento": 7,
+  "crescimento": 8,
   "saturacao": null,
   "score": 4,
   "oportunidade": false
  },
- "kit brocas sds plus": {
-  "g_trends": 0.3902439024390244,
+ "chave catraca": {
+  "g_trends": 1.087295651244791,
+  "interesse": 67,
+  "sustentado": true,
+  "crescimento": 9,
+  "saturacao": null,
+  "score": 4,
+  "oportunidade": false
+ },
+ "mini serra elétrica sem fio": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Mini pistola de cola quente sem fio USB": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Fita dupla face transparente nano em rolo largo": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Luminária LED com sensor de movimento magnética": {
+  "novo": true,
+  "g_trends": 0.24521072796934865,
   "interesse": 0,
   "sustentado": false,
   "crescimento": 0,
@@ -114,74 +233,50 @@
   "score": 0,
   "oportunidade": false
  },
- "Gabarito duplicador de contornos": {
+ "Mini seladora de embalagens portátil a pilha": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "oportunidade": false
  },
- "Chave multifuncional 8 em 1 para pias": {
+ "Esponja mágica melamina em bloco grande": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "oportunidade": false
  },
- "Nível laser 360 autonivelante": {
+ "Organizador giratório para temperos e geladeira": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "oportunidade": false
  },
- "Trena digital a laser recarregável": {
+ "Escova limpa cantos e rejuntes elétrica": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "oportunidade": false
  },
- "Kit raspador e aplicador de silicone 3 em 1": {
+ "Suporte veicular magnético com carregador por indução": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "oportunidade": false
  },
- "Mini motosserra portátil a bateria": {
+ "Rodo silicone multifuncional limpa vidro e pia": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "oportunidade": false
  },
- "Caneta detectora de tensão sem contato": {
+ "Lanterna de cabeça LED recarregável com sensor": {
   "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Adaptador rebitador para parafusadeira": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Detector digital de vigas e canos na parede": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Esquadro multifuncional com gabarito de perfuração": {
-  "novo": true,
-  "g_trends": 0.3902439024390244,
-  "interesse": 0,
-  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
