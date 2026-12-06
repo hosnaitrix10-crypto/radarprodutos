@@ -24,10 +24,34 @@ def parse_json(t):
     except json.JSONDecodeError:
         return None
 
+GM = {"models": None, "noweb": False, "dead": False}
+
+def gemini_models():
+    """Pergunta ao Google quais modelos flash a SUA conta pode usar (mais novo primeiro)."""
+    import urllib.request, re
+    if os.getenv("GEMINI_MODEL"): return [os.getenv("GEMINI_MODEL")]
+    try:
+        req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": GKEY})
+        ms = json.load(urllib.request.urlopen(req, timeout=30)).get("models", [])
+    except Exception as e:
+        DIAG.append(f"Gemini: nao consegui listar modelos ({type(e).__name__})"); return ["gemini-flash-latest"]
+    bad = ("image", "tts", "live", "audio", "embed", "robotics", "computer", "aqa", "imagen", "veo", "learn", "native")
+    c, names = [], []
+    for m in ms:
+        n = m["name"].split("/")[-1]
+        names.append(n)
+        if "generateContent" in m.get("supportedGenerationMethods", []) and n.startswith("gemini-") and "flash" in n and not any(b in n for b in bad):
+            v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+            c.append((-(float(v.group(1)) if v else 0), "preview" in n or "exp" in n, "lite" in n, n))
+    out = (["gemini-flash-latest"] if "gemini-flash-latest" in names else []) + [x[3] for x in sorted(c)]
+    return (out or ["gemini-flash-latest"])[:4]
+
 def gemini(prompt):
     import urllib.request
-    for model in dict.fromkeys([os.getenv("GEMINI_MODEL", "gemini-2.5-flash"), "gemini-2.5-flash-lite"]):
-        for tools in ([{"google_search": {}}], None):
+    if GM["dead"]: return None
+    if GM["models"] is None: GM["models"] = gemini_models()
+    for model in GM["models"]:
+        for tools in ([None] if GM["noweb"] else [[{"google_search": {}}], None]):
             body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}]}
             if tools: body["tools"] = tools
             req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
@@ -36,13 +60,15 @@ def gemini(prompt):
                 r = json.load(urllib.request.urlopen(req, timeout=90))
                 txt = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
                 time.sleep(7)  # respeita o limite por minuto do plano gratuito
+                GM["models"] = [model]
+                if not tools: GM["noweb"] = True; DIAG.append(f"Gemini {model} sem busca web (cota ou plano): estimativa sem web")
                 res = parse_json(txt)
                 if res is None: DIAG.append(f"Gemini {model}: resposta sem JSON {txt[:100]!r}")
-                elif not tools: DIAG.append("Gemini sem busca web (cota ou plano): estimativa sem web")
                 return res
             except Exception as e:
                 det = e.read().decode()[:160] if hasattr(e, "read") else str(e)[:160]
                 DIAG.append(f"Gemini {model}{' sem web' if not tools else ''}: {type(e).__name__} {det}")
+    GM["dead"] = True
     return None
 
 def claude(prompt, max_tokens=2000):
