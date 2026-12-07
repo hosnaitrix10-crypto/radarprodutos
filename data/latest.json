@@ -1,163 +1,89 @@
 {
- "organizador de ferramentas": {
-  "g_trends": 2.9601873536299768,
-  "interesse": 13,
+ "kit brocas sds plus": {
+  "g_trends": 4.571428571428571,
+  "interesse": 4,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 30,
-  "score": 70,
-  "oportunidade": true,
-  "claude": {
-   "produto": "organizador de ferramentas",
-   "saturacao": 30,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 69.9,
-   "margem": "ok",
-   "riscos": [
-    "Volume físico da caixa/maleta elevando o frete",
-    "Interesse de busca ainda em patamar baixo"
-   ],
-   "angulo_anuncio": "Transformação 'antes e depois' da organização de uma oficina ou garagem bagunçada.",
-   "veredito": "observar",
-   "motivo": "Crescimento alto (100%), porém o volume de interesse absoluto ainda é reduzido (13); vale acompanhar a curva de adoção."
-  },
-  "sat_claude": 30
- },
- "lanterna led de trabalho": {
-  "g_trends": 7.785714285714286,
-  "interesse": 7,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 35,
-  "score": 65,
-  "oportunidade": true,
-  "claude": {
-   "produto": "lanterna led de trabalho",
-   "saturacao": 35,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 39.9,
-   "margem": "boa",
-   "riscos": [
-    "Volume de interesse extremamente baixo no público geral",
-    "Fácil substituição por produtos baratos em comércio local"
-   ],
-   "angulo_anuncio": "Uso hands-free com fixação magnética em manutenção automotiva noturna ou emergência doméstica.",
-   "veredito": "evitar",
-   "motivo": "Embora tenha tido pico de crescimento, o interesse atual (7) é insuficiente para sustentar escala de vendas no TikTok Shop."
-  },
-  "sat_claude": 35
- },
- "medidor a laser": {
-  "g_trends": 36.392857142857146,
-  "interesse": 35,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 40,
-  "score": 60,
-  "oportunidade": true,
-  "claude": {
-   "produto": "medidor a laser",
-   "saturacao": 40,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 89.9,
-   "margem": "boa",
-   "riscos": [
-    "Precisão reduzida em locais com forte luz solar direta",
-    "Necessidade de educar o cliente sobre o uso correto"
-   ],
-   "angulo_anuncio": "Comparativo 'trena tradicional vs. medidor a laser' mostrando a medição de um cômodo em segundos sem ajuda.",
-   "veredito": "testar",
-   "motivo": "Produto estilo 'gadget' com forte apelo visual, crescimento expressivo (100%), baixo custo logístico e boa margem."
-  },
-  "sat_claude": 40
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true
  },
  "parafusadeira sem fio": {
-  "g_trends": 8.34423407917384,
-  "interesse": 31,
+  "g_trends": 4.0698125404007754,
+  "interesse": 27,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 65,
-  "score": 35,
-  "oportunidade": false,
-  "claude": {
-   "produto": "parafusadeira sem fio",
-   "saturacao": 65,
-   "concorrencia_tiktok_shop": "muitos",
-   "preco_sugerido_brl": 149.9,
-   "margem": "ok",
-   "riscos": [
-    "Bateria de baixa durabilidade gerando trocas",
-    "Custo elevado de frete pelo peso",
-    "Concorrência com marcas já consolidadas"
-   ],
-   "angulo_anuncio": "Demonstração prática de montagem rápida de móveis em casa sem esforço físico.",
-   "veredito": "testar",
-   "motivo": "Alto crescimento (100%) combinado com ótimo apelo visual para vídeos de 'antes e depois' e rotina doméstica."
-  },
-  "sat_claude": 65
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true
+ },
+ "medidor a laser": {
+  "g_trends": 34.07142857142857,
+  "interesse": 33,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true
+ },
+ "organizador de ferramentas": {
+  "g_trends": 4.097213989330172,
+  "interesse": 14,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true
+ },
+ "lanterna led de trabalho": {
+  "g_trends": 4.571428571428571,
+  "interesse": 4,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true
+ },
+ "Kit extrator de parafusos espanados": {
+  "novo": true,
+  "g_trends": 4.571428571428571,
+  "interesse": 4,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "oportunidade": true
  },
  "serra tico-tico": {
-  "g_trends": 1.577239030254458,
-  "interesse": 17,
+  "g_trends": 1.632206370920461,
+  "interesse": 18,
   "sustentado": false,
-  "crescimento": 58,
-  "saturacao": 50,
-  "score": 29,
-  "oportunidade": true,
-  "claude": {
-   "produto": "serra tico-tico",
-   "saturacao": 50,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 159.9,
-   "margem": "baixa",
-   "riscos": [
-    "Riscos de segurança na demonstração em vídeo",
-    "Frete alto por ser um produto pesado",
-    "Índice de devolução por mau uso ou falta de habilidade do comprador"
-   ],
-   "angulo_anuncio": "Projetos simples de marcenaria DIY para fazer em casa no fim de semana.",
-   "veredito": "observar",
-   "motivo": "Crescimento moderado (58%) e produto de nicho mais técnico, exigindo logística complexa e margens apertadas."
-  },
-  "sat_claude": 50
+  "crescimento": 63,
+  "saturacao": null,
+  "score": 32,
+  "oportunidade": true
+ },
+ "aspirador portátil": {
+  "g_trends": 1.2391253453200355,
+  "interesse": 58,
+  "sustentado": false,
+  "crescimento": 24,
+  "saturacao": null,
+  "score": 12,
+  "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 1.1780696503398007,
-  "interesse": 74,
+  "g_trends": 1.1751377357026462,
+  "interesse": 67,
   "sustentado": true,
   "crescimento": 18,
   "saturacao": null,
   "score": 9,
   "oportunidade": false
  },
- "aspirador portátil": {
-  "g_trends": 1.3225310224592348,
-  "interesse": 57,
-  "sustentado": false,
-  "crescimento": 32,
-  "saturacao": 85,
-  "score": 5,
-  "oportunidade": false,
-  "claude": {
-   "produto": "aspirador portátil",
-   "saturacao": 85,
-   "concorrencia_tiktok_shop": "muitos",
-   "preco_sugerido_brl": 49.9,
-   "margem": "baixa",
-   "riscos": [
-    "Guerra de preços e forte saturação do mercado",
-    "Reclamações sobre potência fraca de sucção",
-    "Altas taxas de devolução"
-   ],
-   "angulo_anuncio": "Limpeza rápida e satisfatória de migalhas no estofado do carro e no teclado do computador.",
-   "veredito": "evitar",
-   "motivo": "Apesar do alto interesse (57), o produto sofre com saturação extrema e crescimento desacelerado (32%), inviabilizando margens saudáveis."
-  },
-  "sat_claude": 85
- },
  "chave catraca": {
-  "g_trends": 1.0851485148514852,
-  "interesse": 68,
+  "g_trends": 1.0854751942618053,
+  "interesse": 64,
   "sustentado": true,
   "crescimento": 9,
   "saturacao": null,
@@ -165,27 +91,87 @@
   "oportunidade": false
  },
  "esmerilhadeira": {
-  "g_trends": 1.0626524160770736,
+  "g_trends": 1.0531980956323743,
   "interesse": 78,
   "sustentado": true,
-  "crescimento": 6,
+  "crescimento": 5,
   "saturacao": null,
-  "score": 3,
+  "score": 2,
   "oportunidade": false
  },
  "espaçador e nivelador de piso": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "kit brocas sds plus": {
+  "g_trends": 0.326530612244898,
+  "interesse": 0,
+  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "oportunidade": false
  },
  "mini serra elétrica sem fio": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Trena laser digital com fita métrica integrada": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Esguicho de alta pressão portátil para mangueira": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Gabarito copiador de contorno para pisos e azulejos": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Mini motosserra elétrica portátil a bateria": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Nível laser autonivelante 360 com tripé": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Bomba de ar elétrica portátil com display digital": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Pistola de pulverização de tinta elétrica para pintura rápida": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Adaptador para furadeira com corte de chapa metálica": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "Chave multiferramenta universal 48 em 1": {
+  "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
