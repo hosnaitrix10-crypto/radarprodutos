@@ -1,7 +1,7 @@
 {
  "kit brocas sds plus": {
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
+  "g_trends": 6.928571428571429,
+  "interesse": 6,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 35,
@@ -14,19 +14,19 @@
    "preco_sugerido_brl": 69.9,
    "margem": "ok",
    "riscos": [
-    "público excessivamente técnico",
-    "baixo apelo visual/viral para compras por impulso",
-    "devolução por incompatibilidade de encaixe no martelete"
+    "Baixo apelo de compra por impulso no TikTok",
+    "Público muito específico e técnico",
+    "Dificuldade de retenção de atenção em vídeos curtos"
    ],
-   "angulo_anuncio": "Comparativo direto perfurando concreto maciço em segundos sem travar",
+   "angulo_anuncio": "Demonstração visual extrema perfurando concreto duro rapidamente sem desgastar a ponta.",
    "veredito": "observar",
-   "motivo": "Item de reposição técnica para nicho específico da construção, com pouca tração de compra por impulso no feed do TikTok."
+   "motivo": "Volume de interesse baixo e forte apelo técnico, tornando a conversão orgânica/paga no TikTok mais complexa."
   },
   "sat_claude": 35
  },
  "organizador de ferramentas": {
-  "g_trends": 3.4352548036758566,
-  "interesse": 17,
+  "g_trends": 15.642857142857142,
+  "interesse": 15,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 40,
@@ -37,176 +37,92 @@
    "saturacao": 40,
    "concorrencia_tiktok_shop": "poucos",
    "preco_sugerido_brl": 79.9,
-   "margem": "ok",
+   "margem": "boa",
    "riscos": [
-    "volume cúbico elevado encarecendo a logística reversa e frete",
-    "fragilidade de travas e dobradiças plásticas"
+    "Percepção de fragilidade se o material for de baixa densidade",
+    "Expectativa do cliente em relação às dimensões reais do produto"
    ],
-   "angulo_anuncio": "Transformação satisfatória 'antes e depois' de bancada e gavetas de ferramentas bagunçadas",
+   "angulo_anuncio": "Transformação 'satisfatória' da bagunça da garagem/oficina em um ambiente 100% organizado em pouquíssimos segundos.",
    "veredito": "testar",
-   "motivo": "Conteúdos de organização e estética 'clean' viralizam com facilidade no TikTok e geram desejo imediato de compra."
+   "motivo": "Produtos de organização têm apelo estético extremamente alto no algoritmo do TikTok, baixo peso de frete e excelente margem de lucro."
   },
   "sat_claude": 40
  },
- "medidor a laser": {
-  "g_trends": 39.392857142857146,
-  "interesse": 38,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 45,
-  "score": 55,
-  "oportunidade": true,
-  "claude": {
-   "produto": "medidor a laser",
-   "saturacao": 45,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 89.9,
-   "margem": "boa",
-   "riscos": [
-    "imprecisão de leitura em modelos ultra baratos",
-    "dificuldade de uso em ambientes externos com luz solar intensa"
-   ],
-   "angulo_anuncio": "Adeus trena enrolada: medindo um cômodo inteiro sozinho em menos de 10 segundos",
-   "veredito": "testar",
-   "motivo": "Produto com forte efeito 'uau' nos primeiros 3 segundos de vídeo, ticket médio atrativo e excelente margem percebida."
-  },
-  "sat_claude": 45
- },
- "Alicate desencapador e crimpador automático de fios": {
-  "novo": true,
-  "g_trends": 7.607142857142857,
-  "interesse": 7,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 50,
-  "score": 50,
-  "oportunidade": true,
-  "claude": {
-   "produto": "Alicate desencapador e crimpador automático de fios",
-   "saturacao": 50,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 54.9,
-   "margem": "boa",
-   "riscos": [
-    "desgaste prematuro das lâminas em cabos rígidos",
-    "reclamações de leigos sobre regulagem de pressão"
-   ],
-   "angulo_anuncio": "Vídeo demonstrativo hipnótico e ASMR desencapando fios em frações de segundo",
-   "veredito": "testar",
-   "motivo": "Demonstração visual altamente viciante e satisfatória para retenção do algoritmo, com ticket de entrada propício para compra por impulso."
-  },
-  "sat_claude": 50
- },
  "serra tico-tico": {
-  "g_trends": 1.9041259241593134,
-  "interesse": 17,
+  "g_trends": 4.243335611756665,
+  "interesse": 27,
   "sustentado": false,
-  "crescimento": 90,
-  "saturacao": 50,
+  "crescimento": 100,
+  "saturacao": 55,
   "score": 45,
   "oportunidade": true,
   "claude": {
    "produto": "serra tico-tico",
-   "saturacao": 50,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 169.9,
+   "saturacao": 55,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 159.9,
    "margem": "ok",
    "riscos": [
-    "ticket elevado reduzindo compra não planejada",
-    "potencial restrição de algoritmo em anúncios por envolver lâmina de corte exposta",
-    "maior índice de devolução por complexidade de operação"
+    "Risco de segurança/acidentes no manuseio sem instrução",
+    "Alto peso e volume aumentando custo logístico",
+    "Devoluções caso o cliente não consiga utilizar em materiais mais duros"
    ],
-   "angulo_anuncio": "Cortes curvos perfeitos e projetos de marcenaria DIY feitos em casa",
-   "veredito": "observar",
-   "motivo": "Barreira de entrada maior de preço e risco de restrições de moderação quanto a ferramentas de corte reduzem a tração orgânica rápida."
+   "angulo_anuncio": "Projetos de marcenaria criativa 'antes e depois' cortando formatos personalizados em madeira com facilidade.",
+   "veredito": "testar",
+   "motivo": "Maior nível de interesse do lote e forte apelo transformacional para vídeos de reforma e artesanais."
   },
-  "sat_claude": 50
+  "sat_claude": 55
  },
  "parafusadeira sem fio": {
-  "g_trends": 6.973860182370821,
+  "g_trends": 5.087779690189329,
   "interesse": 25,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 65,
-  "score": 35,
+  "saturacao": 70,
+  "score": 30,
   "oportunidade": false,
   "claude": {
    "produto": "parafusadeira sem fio",
-   "saturacao": 65,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 139.9,
+   "saturacao": 70,
+   "concorrencia_tiktok_shop": "muitos",
+   "preco_sugerido_brl": 149.9,
    "margem": "boa",
    "riscos": [
-    "baterias de baixa amperagem gerando avaliações negativas",
-    "peso da maleta elevando o custo de frete",
-    "concorrência com marcas consolidadas"
+    "Alto índice de concorrência com grandes marcas e marketplaces",
+    "Garantia e suporte técnico para bateria/motor",
+    "Custo de frete devido ao peso do kit"
    ],
-   "angulo_anuncio": "Demonstração prática de montagem rápida de móveis e bricolagem doméstica sem esforço",
+   "angulo_anuncio": "Montagem rápida de móveis e pequenos reparos domésticos no estilo DIY (Faça Você Mesmo) mostrando facilidade de uso.",
    "veredito": "testar",
-   "motivo": "Ferramenta essencial com alto apelo visual de utilidade cotidiana ('life hack'), vendendo muito bem em kits completos com acessórios."
+   "motivo": "Excelente apelo visual para vídeos curtos de utilidade doméstica e montagem, com alto volume de busca e interesse."
   },
-  "sat_claude": 65
- },
- "Torneira aeradora giratória articulada 1080 graus": {
-  "novo": true,
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 85,
-  "score": 15,
-  "oportunidade": false,
-  "claude": {
-   "produto": "Torneira aeradora giratória articulada 1080 graus",
-   "saturacao": 85,
-   "concorrencia_tiktok_shop": "muitos",
-   "preco_sugerido_brl": 39.9,
-   "margem": "ok",
-   "riscos": [
-    "fadiga severa de criativos em redes sociais",
-    "margem comprimida por guerra predatória de preços",
-    "vazamentos por rosca incompatível em torneiras antigas"
-   ],
-   "angulo_anuncio": "Facilidade para lavar o rosto e enxaguar a pia sem respingos na bancada",
-   "veredito": "evitar",
-   "motivo": "Produto em fase de declínio de ciclo de vida no e-commerce de vídeos, com concorrência saturada e baixíssimo ticket médio."
-  },
-  "sat_claude": 85
+  "sat_claude": 70
  },
  "aspirador portátil": {
-  "g_trends": 1.2273654622115429,
-  "interesse": 59,
+  "g_trends": 1.2914285714285714,
+  "interesse": 60,
   "sustentado": false,
-  "crescimento": 23,
+  "crescimento": 29,
   "saturacao": null,
-  "score": 12,
+  "score": 14,
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 1.2087912087912087,
-  "interesse": 74,
+  "g_trends": 1.1989832231825113,
+  "interesse": 78,
   "sustentado": true,
-  "crescimento": 21,
+  "crescimento": 20,
   "saturacao": null,
   "score": 10,
   "oportunidade": false
  },
- "esmerilhadeira": {
-  "g_trends": 1.077361788243952,
-  "interesse": 77,
-  "sustentado": true,
-  "crescimento": 8,
-  "saturacao": null,
-  "score": 4,
-  "oportunidade": false
- },
  "chave catraca": {
-  "g_trends": 1.0893349075167256,
-  "interesse": 67,
-  "sustentado": true,
-  "crescimento": 9,
+  "g_trends": 1.025417330760842,
+  "interesse": 54,
+  "sustentado": false,
+  "crescimento": 3,
   "saturacao": null,
-  "score": 4,
+  "score": 2,
   "oportunidade": false
  },
  "espaçador e nivelador de piso": {
@@ -215,58 +131,19 @@
   "score": 0,
   "oportunidade": false
  },
+ "esmerilhadeira": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
+ "medidor a laser": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "oportunidade": false
+ },
  "mini serra elétrica sem fio": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "lanterna led de trabalho": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Mini motosserra elétrica portátil a bateria": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Nível laser 4D autonivelante 16 linhas": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Gabarito copiador de contornos multifuncional": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Parafusadeira de precisão elétrica recarregável": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Lavadora de alta pressão portátil sem fio": {
-  "novo": true,
-  "g_trends": 0.6829268292682927,
-  "interesse": 1,
-  "sustentado": false,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Trena laser digital com fita métrica integrada": {
-  "novo": true,
   "g_trends": 0.3902439024390244,
   "interesse": 0,
   "sustentado": false,
@@ -275,15 +152,7 @@
   "score": 0,
   "oportunidade": false
  },
- "Luminária solar de parede com sensor de presença": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Adaptador de rebite para furadeira elétrica": {
-  "novo": true,
+ "lanterna led de trabalho": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
