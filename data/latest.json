@@ -1,94 +1,4 @@
 {
- "parafusadeira sem fio": {
-  "g_trends": 2.4272445820433437,
-  "interesse": 24,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
- },
- "medidor a laser": {
-  "g_trends": 37.892857142857146,
-  "interesse": 37,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
- },
- "serra tico-tico": {
-  "g_trends": 3.8518518518518516,
-  "interesse": 25,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
- },
- "organizador de ferramentas": {
-  "g_trends": 40.607142857142854,
-  "interesse": 40,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
- },
- "lanterna led de trabalho": {
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
- },
- "aspirador portátil": {
-  "g_trends": 1.2839363797991448,
-  "interesse": 59,
-  "sustentado": false,
-  "crescimento": 28,
-  "saturacao": null,
-  "score": 14,
-  "confirmado": false,
-  "oportunidade": false
- },
- "lixadeira orbital": {
-  "g_trends": 1.1853381517811048,
-  "interesse": 71,
-  "sustentado": true,
-  "crescimento": 19,
-  "saturacao": null,
-  "score": 10,
-  "confirmado": false,
-  "oportunidade": false
- },
- "chave catraca": {
-  "g_trends": 1.0670383275261324,
-  "interesse": 67,
-  "sustentado": true,
-  "crescimento": 7,
-  "saturacao": null,
-  "score": 4,
-  "confirmado": false,
-  "oportunidade": false
- },
- "esmerilhadeira": {
-  "g_trends": 1.0437924302904926,
-  "interesse": 79,
-  "sustentado": true,
-  "crescimento": 4,
-  "saturacao": null,
-  "score": 2,
-  "confirmado": false,
-  "oportunidade": false
- },
  "espaçador e nivelador de piso": {
   "crescimento": 0,
   "saturacao": null,
@@ -103,6 +13,41 @@
   "confirmado": false,
   "oportunidade": false
  },
+ "esmerilhadeira": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "parafusadeira sem fio": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "medidor a laser": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "serra tico-tico": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "lixadeira orbital": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
  "mini serra elétrica sem fio": {
   "crescimento": 0,
   "saturacao": null,
@@ -110,45 +55,35 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Gabarito copiador de contorno de precisão": {
-  "novo": true,
-  "g_trends": 0.3902439024390244,
-  "interesse": 0,
-  "sustentado": false,
+ "organizador de ferramentas": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "confirmado": false,
   "oportunidade": false
  },
- "Nível laser autonivelante 3D 12 linhas": {
-  "novo": true,
+ "lanterna led de trabalho": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "confirmado": false,
   "oportunidade": false
  },
- "Trena a laser digital portátil 40m": {
-  "novo": true,
+ "aspirador portátil": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "confirmado": false,
   "oportunidade": false
  },
- "Alicate desencapador e crimpador de fios automático": {
-  "novo": true,
-  "g_trends": 0.47386759581881527,
-  "interesse": 0,
-  "sustentado": false,
+ "chave catraca": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "confirmado": false,
   "oportunidade": false
  },
- "Caneta detectora de tensão e voltagem sem contato": {
+ "Trena a laser digital multifuncional": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -156,29 +91,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Chave bocal universal multifuncional mágica": {
-  "novo": true,
-  "g_trends": 0.3902439024390244,
-  "interesse": 0,
-  "sustentado": false,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Adaptador de furadeira para corte de chapa metálica": {
-  "novo": true,
-  "g_trends": 0.3902439024390244,
-  "interesse": 0,
-  "sustentado": false,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Mini parafusadeira elétrica recarregável articulada": {
+ "Nível laser 360 graus autonivelante": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -186,7 +99,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Spray selante impermeabilizante de borracha líquida": {
+ "Gabarito duplicador de contorno e relevo": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -194,7 +107,55 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Detector digital de canos e vigas na parede": {
+ "Lavadora de alta pressão portátil a bateria": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Parafusadeira elétrica mini com estojo magnético": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Alicate desencapador automático de fios": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Adaptador de rebite para furadeira": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Caneta detectora de tensão sem contato": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Extensor angular flexível para parafusadeira": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Chave catraca multifuncional tipo soquete universal": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
