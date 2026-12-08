@@ -107,7 +107,7 @@ def claude(prompt, max_tokens=2000):
     return None
 
 def descobrir(n):
-    p = (f"Hoje é {HOJE}. Pesquise na web e liste {n} produtos físicos (ferramentas, utilidades, gadgets de casa e obra) "
+    p = (f"Hoje é {HOJE}. Pesquise na web e liste {n} produtos físicos ({CFG.get('tema', 'ferramentas e utilidades')}) "
          "que estão ganhando tração no TikTok Shop Brasil, ainda com poucos vendedores. "
          "Responda SOMENTE um array JSON de strings curtas em português, sem inventar.")
     r = claude(p, 1200)
@@ -146,6 +146,9 @@ def inbox():
             if pd.notna(v7) and pd.notna(v30): p["g_sales"] = (v7 * 30 / 7 + 1) / (v30 + 1)
             if pd.notna(vend): p["sat"] = clip(math.log10(vend + 1) / math.log10(CFG["vendedores_saturado"] + 1) * 100)
             p["vendedores"] = None if pd.isna(vend) else int(vend)
+            if pd.notna(v7): p["vendas_7d"] = int(v7)
+            for c in ("afiliados", "carrinho", "estoque", "avaliacao"):
+                if pd.notna(num(r.get(c))): p[c] = r.get(c)
             out[nome] = p
     return out
 
@@ -155,6 +158,7 @@ def pontuar(p):
     sat = p.get("sat") if p.get("sat") is not None else p.get("sat_claude")
     p["saturacao"] = None if sat is None else int(round(sat))
     p["score"] = int(round(p["crescimento"] * (1 - (50 if sat is None else sat) / 100)))
+    p["confirmado"] = p.get("g_sales") is not None
     p["oportunidade"] = p["crescimento"] >= CFG["min_crescimento"] and (sat is None or sat <= CFG["max_saturacao"])
 
 def validar_lote(top):
@@ -164,6 +168,7 @@ def validar_lote(top):
               "{\"produto\": igual ao recebido, \"saturacao\": 0-100 (100 = muitos vendedores/anúncios iguais), "
               "\"concorrencia_tiktok_shop\": \"poucos|medio|muitos\", \"preco_sugerido_brl\": numero|null, \"margem\": \"baixa|ok|boa\", "
               "\"riscos\": [\"...\"], \"angulo_anuncio\": \"...\", \"veredito\": \"testar|observar|evitar\", \"motivo\": \"...\"}. "
+              "Se não houver evidência clara de que o produto está em alta no TikTok Shop Brasil agora, ou se parecer ultrapassado, use veredito observar ou evitar e diga isso no motivo. "
               "Use null quando não souber. Não invente números.")
     r = claude(prompt, 4000)
     return {str(x.get("produto", "")).strip().lower(): x for x in r if isinstance(x, dict)} if isinstance(r, list) else {}
@@ -195,11 +200,17 @@ def main():
                 pontuar(p)
         rank = sorted(itens.items(), key=lambda kv: kv[1]["score"], reverse=True)
     json.dump(dict(rank), open("data/latest.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
-    L = [f"# Radar de produtos · {HOJE}", "", "Em alta e fora de saturação aparecem primeiro. Crescimento e saturação vão de 0 a 100.", "",
-         "| # | Produto | Cresc. | Satur. | Score | Veredito |", "|---|---|---|---|---|---|"]
-    for i, (n, p) in enumerate([kv for kv in rank if kv[1]["oportunidade"]][:15], 1):
+    cab = ["| # | Produto | Cresc. | Satur. | Score | Vendas 7d | Carrinho | Avaliação | Veredito |", "|---|---|---|---|---|---|---|---|---|"]
+    def linha(i, n, p):
         c = p.get("claude", {})
-        L.append(f"| {i} | {n} | {p['crescimento']} | {p['saturacao'] if p['saturacao'] is not None else '?'} | {p['score']} | {c.get('veredito', '-')} |")
+        return f"| {i} | {n} | {p['crescimento']} | {p['saturacao'] if p['saturacao'] is not None else '?'} | {p['score']} | {p.get('vendas_7d', '-')} | {p.get('carrinho', '-')} | {p.get('avaliacao', '-')} | {c.get('veredito', '-')} |"
+    ops = [kv for kv in rank if kv[1]["oportunidade"]]
+    conf = [kv for kv in ops if kv[1]["confirmado"]][:15]
+    so_tr = [kv for kv in ops if not kv[1]["confirmado"]][:10]
+    L = [f"# Radar de produtos · {HOJE}", "", "## ✅ Confirmados com dados de vendas do TikTok Shop"]
+    L += (cab + [linha(i, n, p) for i, (n, p) in enumerate(conf, 1)]) if conf else ["Nenhum ainda. Coloque um CSV (Kalodata, FastMoss ou feito à mão) em data/inbox/. Veja modelo.csv.example."]
+    L += ["", "## ⚠️ Só Google Trends (NÃO confirmados no TikTok Shop)", "O Trends mede buscas no Google, não vendas no TikTok Shop. Estes podem estar ultrapassados ou saturados lá. Confirme no app antes de investir.", ""]
+    L += (cab + [linha(i, n, p) for i, (n, p) in enumerate(so_tr, 1)]) if so_tr else ["Nenhum."]
     for n, p in rank:
         c = p.get("claude")
         if c and p["oportunidade"]:
