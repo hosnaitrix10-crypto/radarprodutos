@@ -1,38 +1,42 @@
 {
- "kit brocas sds plus": {
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "oportunidade": true
- },
  "parafusadeira sem fio": {
-  "g_trends": 4.0698125404007754,
-  "interesse": 27,
+  "g_trends": 2.4272445820433437,
+  "interesse": 24,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
   "score": 50,
+  "confirmado": false,
   "oportunidade": true
  },
  "medidor a laser": {
-  "g_trends": 34.07142857142857,
-  "interesse": 33,
+  "g_trends": 37.892857142857146,
+  "interesse": 37,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
   "score": 50,
+  "confirmado": false,
+  "oportunidade": true
+ },
+ "serra tico-tico": {
+  "g_trends": 3.8518518518518516,
+  "interesse": 25,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "confirmado": false,
   "oportunidade": true
  },
  "organizador de ferramentas": {
-  "g_trends": 4.097213989330172,
-  "interesse": 14,
+  "g_trends": 40.607142857142854,
+  "interesse": 40,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
   "score": 50,
+  "confirmado": false,
   "oportunidade": true
  },
  "lanterna led de trabalho": {
@@ -42,139 +46,160 @@
   "crescimento": 100,
   "saturacao": null,
   "score": 50,
-  "oportunidade": true
- },
- "Kit extrator de parafusos espanados": {
-  "novo": true,
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "oportunidade": true
- },
- "serra tico-tico": {
-  "g_trends": 1.632206370920461,
-  "interesse": 18,
-  "sustentado": false,
-  "crescimento": 63,
-  "saturacao": null,
-  "score": 32,
+  "confirmado": false,
   "oportunidade": true
  },
  "aspirador portátil": {
-  "g_trends": 1.2391253453200355,
-  "interesse": 58,
+  "g_trends": 1.2839363797991448,
+  "interesse": 59,
   "sustentado": false,
-  "crescimento": 24,
+  "crescimento": 28,
   "saturacao": null,
-  "score": 12,
+  "score": 14,
+  "confirmado": false,
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 1.1751377357026462,
-  "interesse": 67,
+  "g_trends": 1.1853381517811048,
+  "interesse": 71,
   "sustentado": true,
-  "crescimento": 18,
+  "crescimento": 19,
   "saturacao": null,
-  "score": 9,
+  "score": 10,
+  "confirmado": false,
   "oportunidade": false
  },
  "chave catraca": {
-  "g_trends": 1.0854751942618053,
-  "interesse": 64,
+  "g_trends": 1.0670383275261324,
+  "interesse": 67,
   "sustentado": true,
-  "crescimento": 9,
+  "crescimento": 7,
   "saturacao": null,
   "score": 4,
+  "confirmado": false,
   "oportunidade": false
  },
  "esmerilhadeira": {
-  "g_trends": 1.0531980956323743,
-  "interesse": 78,
+  "g_trends": 1.0437924302904926,
+  "interesse": 79,
   "sustentado": true,
-  "crescimento": 5,
+  "crescimento": 4,
   "saturacao": null,
   "score": 2,
+  "confirmado": false,
   "oportunidade": false
  },
  "espaçador e nivelador de piso": {
-  "g_trends": 0.326530612244898,
-  "interesse": 0,
-  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "kit brocas sds plus": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
   "oportunidade": false
  },
  "mini serra elétrica sem fio": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
+  "confirmado": false,
   "oportunidade": false
  },
- "Trena laser digital com fita métrica integrada": {
+ "Gabarito copiador de contorno de precisão": {
+  "novo": true,
+  "g_trends": 0.3902439024390244,
+  "interesse": 0,
+  "sustentado": false,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Nível laser autonivelante 3D 12 linhas": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
+  "confirmado": false,
   "oportunidade": false
  },
- "Esguicho de alta pressão portátil para mangueira": {
+ "Trena a laser digital portátil 40m": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
+  "confirmado": false,
   "oportunidade": false
  },
- "Gabarito copiador de contorno para pisos e azulejos": {
+ "Alicate desencapador e crimpador de fios automático": {
+  "novo": true,
+  "g_trends": 0.47386759581881527,
+  "interesse": 0,
+  "sustentado": false,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Caneta detectora de tensão e voltagem sem contato": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
+  "confirmado": false,
   "oportunidade": false
  },
- "Mini motosserra elétrica portátil a bateria": {
+ "Chave bocal universal multifuncional mágica": {
+  "novo": true,
+  "g_trends": 0.3902439024390244,
+  "interesse": 0,
+  "sustentado": false,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Adaptador de furadeira para corte de chapa metálica": {
+  "novo": true,
+  "g_trends": 0.3902439024390244,
+  "interesse": 0,
+  "sustentado": false,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Mini parafusadeira elétrica recarregável articulada": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
+  "confirmado": false,
   "oportunidade": false
  },
- "Nível laser autonivelante 360 com tripé": {
+ "Spray selante impermeabilizante de borracha líquida": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
+  "confirmado": false,
   "oportunidade": false
  },
- "Bomba de ar elétrica portátil com display digital": {
+ "Detector digital de canos e vigas na parede": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
-  "oportunidade": false
- },
- "Pistola de pulverização de tinta elétrica para pintura rápida": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Adaptador para furadeira com corte de chapa metálica": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "oportunidade": false
- },
- "Chave multiferramenta universal 48 em 1": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
+  "confirmado": false,
   "oportunidade": false
  }
 }
