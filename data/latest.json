@@ -1,47 +1,213 @@
 {
- "espaçador e nivelador de piso": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
  "kit brocas sds plus": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
+  "g_trends": 4.571428571428571,
+  "interesse": 4,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 35,
+  "score": 65,
   "confirmado": false,
-  "oportunidade": false
+  "oportunidade": true,
+  "claude": {
+   "produto": "kit brocas sds plus",
+   "saturacao": 35,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 49.9,
+   "margem": "ok",
+   "riscos": [
+    "Produto excessivamente técnico sem apelo visual",
+    "Baixo volume de interesse orgânico",
+    "Devoluções por incompatibilidade de encaixe"
+   ],
+   "angulo_anuncio": "Demonstração de perfuração contínua em concreto bruto sem travar nem quebrar a ponta.",
+   "veredito": "evitar",
+   "motivo": "Demanda estritamente profissional/utilitária, sem apelo para compras por impulso no feed do TikTok Shop."
+  },
+  "sat_claude": 35
  },
- "esmerilhadeira": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
+ "organizador de ferramentas": {
+  "g_trends": 7.289198606271777,
+  "interesse": 18,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 40,
+  "score": 60,
   "confirmado": false,
-  "oportunidade": false
- },
- "parafusadeira sem fio": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
+  "oportunidade": true,
+  "claude": {
+   "produto": "organizador de ferramentas",
+   "saturacao": 40,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 69.9,
+   "margem": "boa",
+   "riscos": [
+    "Volume cúbico aumentando custo de transporte",
+    "Expectativa quanto à espessura e resistência do material"
+   ],
+   "angulo_anuncio": "Transformação antes e depois de ferramentas jogadas para uma maleta compacta e acessível.",
+   "veredito": "testar",
+   "motivo": "Vídeos de organização e transformação têm alta retenção orgânica na plataforma e baixa barreira técnica de venda."
+  },
+  "sat_claude": 40
  },
  "medidor a laser": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
+  "g_trends": 3.0940766550522647,
+  "interesse": 7,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 45,
+  "score": 55,
   "confirmado": false,
-  "oportunidade": false
+  "oportunidade": true,
+  "claude": {
+   "produto": "medidor a laser",
+   "saturacao": 45,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 89.9,
+   "margem": "boa",
+   "riscos": [
+    "Necessidade de educar usuários leigos sobre medição externa",
+    "Uso esporádico que pode desacelerar recompra"
+   ],
+   "angulo_anuncio": "Demonstração medindo cômodos inteiros em 3 segundos sozinho, sem trena metálica dobrando.",
+   "veredito": "testar",
+   "motivo": "Funciona muito bem como gadget visual curioso com efeito 'satisfatório' e margem saudável para precificação intermediária."
+  },
+  "sat_claude": 45
  },
  "serra tico-tico": {
-  "crescimento": 0,
+  "g_trends": 3.154870723426482,
+  "interesse": 26,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 60,
+  "score": 40,
+  "confirmado": false,
+  "oportunidade": true,
+  "claude": {
+   "produto": "serra tico-tico",
+   "saturacao": 60,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 179.9,
+   "margem": "ok",
+   "riscos": [
+    "Ticket mais elevado reduzindo compra impulsiva",
+    "Preocupações com segurança e risco de acidentes",
+    "Custos logísticos de devolução"
+   ],
+   "angulo_anuncio": "Criação de peças de marcenaria decorativa em minutos com cortes curvos perfeitos.",
+   "veredito": "observar",
+   "motivo": "Embora tenha interesse relevante, o ticket médio e os riscos de uso para público leigo exigem validação cautelosa de criativos antes de escalar estoque."
+  },
+  "sat_claude": 60
+ },
+ "lanterna led de trabalho": {
+  "g_trends": 4.571428571428571,
+  "interesse": 4,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 70,
+  "score": 30,
+  "confirmado": false,
+  "oportunidade": false,
+  "claude": {
+   "produto": "lanterna led de trabalho",
+   "saturacao": 70,
+   "concorrencia_tiktok_shop": "muitos",
+   "preco_sugerido_brl": 39.9,
+   "margem": "baixa",
+   "riscos": [
+    "Extrema comoditização e guerra de preços",
+    "Qualidade e duração inconsistentes da bateria",
+    "Interesse residual muito baixo"
+   ],
+   "angulo_anuncio": "Mecânico trabalhando com as mãos livres graças ao ímã de fixação potente e foco aberto.",
+   "veredito": "evitar",
+   "motivo": "Item commoditizado com métricas de interesse estagnadas e margem comprimida pela presença maciça em múltiplos marketplaces."
+  },
+  "sat_claude": 70
+ },
+ "parafusadeira sem fio": {
+  "g_trends": 4.262123197903014,
+  "interesse": 28,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 75,
+  "score": 25,
+  "confirmado": false,
+  "oportunidade": false,
+  "claude": {
+   "produto": "parafusadeira sem fio",
+   "saturacao": 75,
+   "concorrencia_tiktok_shop": "muitos",
+   "preco_sugerido_brl": 129.9,
+   "margem": "ok",
+   "riscos": [
+    "Forte concorrência com grandes marcas consolidadas",
+    "Garantia e desgaste de baterias genéricas",
+    "Frete elevado por peso"
+   ],
+   "angulo_anuncio": "Desafio de montagem rápida de móveis comparando o esforço manual contra a parafusadeira.",
+   "veredito": "testar",
+   "motivo": "Apresenta alto interesse e excelente apelo de demonstração 'faça você mesmo', formato consagrado no TikTok Shop."
+  },
+  "sat_claude": 75
+ },
+ "aspirador portátil": {
+  "g_trends": 1.2725667828106852,
+  "interesse": 60,
+  "sustentado": true,
+  "crescimento": 27,
   "saturacao": null,
-  "score": 0,
+  "score": 14,
   "confirmado": false,
   "oportunidade": false
  },
  "lixadeira orbital": {
+  "g_trends": 1.158503789422215,
+  "interesse": 62,
+  "sustentado": true,
+  "crescimento": 16,
+  "saturacao": null,
+  "score": 8,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Esguicho de alta pressão para mangueira": {
+  "novo": true,
+  "g_trends": 1.156794425087108,
+  "interesse": 2,
+  "sustentado": false,
+  "crescimento": 16,
+  "saturacao": null,
+  "score": 8,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "chave catraca": {
+  "g_trends": 1.060419601156498,
+  "interesse": 63,
+  "sustentado": true,
+  "crescimento": 6,
+  "saturacao": null,
+  "score": 3,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "esmerilhadeira": {
+  "g_trends": 1.033397086950125,
+  "interesse": 77,
+  "sustentado": true,
+  "crescimento": 3,
+  "saturacao": null,
+  "score": 2,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "espaçador e nivelador de piso": {
+  "g_trends": 0.43205574912891986,
+  "interesse": 0,
+  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
@@ -55,35 +221,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "organizador de ferramentas": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "lanterna led de trabalho": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "aspirador portátil": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "chave catraca": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Trena a laser digital multifuncional": {
+ "Chave multifuncional para instalação de pia e torneira": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -91,7 +229,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Nível laser 360 graus autonivelante": {
+ "Gabarito copiador de contornos profissional": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -99,7 +237,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Gabarito duplicador de contorno e relevo": {
+ "Mini motosserra portátil a bateria": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -107,7 +245,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Lavadora de alta pressão portátil a bateria": {
+ "Caneta detectora de voltagem sem contato": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -115,7 +253,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Parafusadeira elétrica mini com estojo magnético": {
+ "Nível laser autonivelante 360 graus": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -123,7 +261,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Alicate desencapador automático de fios": {
+ "Trena laser digital multifuncional": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -131,7 +269,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Adaptador de rebite para furadeira": {
+ "Extrator de parafusos danificados e espanados": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -139,23 +277,18 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Caneta detectora de tensão sem contato": {
+ "Fita de vedação impermeável anti-infiltração": {
   "novo": true,
+  "g_trends": 0.26229508196721313,
+  "interesse": 0,
+  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "confirmado": false,
   "oportunidade": false
  },
- "Extensor angular flexível para parafusadeira": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Chave catraca multifuncional tipo soquete universal": {
+ "Bocal universal extensor de torneira giratório 1080°": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
