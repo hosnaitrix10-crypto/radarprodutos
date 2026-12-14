@@ -1,59 +1,33 @@
 {
- "Gabarito localizador de furos universal para cerâmica": {
-  "novo": true,
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
+ "serra tico-tico": {
+  "g_trends": 2.750524109014675,
+  "interesse": 20,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 35,
-  "score": 65,
+  "saturacao": 30,
+  "score": 70,
   "confirmado": false,
   "oportunidade": true,
   "claude": {
-   "produto": "Gabarito localizador de furos universal para cerâmica",
-   "saturacao": 35,
+   "produto": "serra tico-tico",
+   "saturacao": 30,
    "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 49.9,
-   "margem": "boa",
-   "riscos": [
-    "Ticket médio individual baixo, exigindo kits ou combos para rentabilizar",
-    "Uso esporádico pelo consumidor final não-profissional"
-   ],
-   "angulo_anuncio": "O segredo de obra para acertar a furação exata de canos e registros em azulejos sem desperdiçar cerâmica",
-   "veredito": "testar",
-   "motivo": "Demonstração rápida no estilo 'gambiarra profissional / truque prático', resolve uma dor crítica na obra, tem frete leve e baixa saturação local."
-  },
-  "sat_claude": 35
- },
- "kit brocas sds plus": {
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 40,
-  "score": 60,
-  "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "kit brocas sds plus",
-   "saturacao": 40,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 69.9,
+   "preco_sugerido_brl": 179.9,
    "margem": "ok",
    "riscos": [
-    "Produto excessivamente técnico para consumo de massa",
-    "Baixo apelo visual e ausência de fator 'uau' para vídeos curtos",
-    "Conversão por impulso quase nula"
+    "risco de segurança/acidentes reduz alcance orgânico em vídeos",
+    "não é produto de compra por impulso",
+    "custo de devolução elevado devido ao peso"
    ],
-   "angulo_anuncio": "Demonstração de perfuração rápida e contínua em concreto rígido sem quebra nem perda de afiação",
-   "veredito": "evitar",
-   "motivo": "Item puramente técnico de reposição para construção pesada, sem apelo emocional ou visual e sem tração observada no TikTok Shop Brasil."
+   "angulo_anuncio": "Corte preciso em curvas para projetos criativos de artesanato e marcenaria caseira.",
+   "veredito": "observar",
+   "motivo": "Demanda é majoritariamente de busca planejada e não descoberta espontânea no feed; ticket e riscos operacionais exigem cautela no TikTok Shop."
   },
-  "sat_claude": 40
+  "sat_claude": 30
  },
- "organizador de ferramentas": {
-  "g_trends": 38.392857142857146,
-  "interesse": 37,
+ "medidor a laser": {
+  "g_trends": 29.25,
+  "interesse": 28,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 45,
@@ -61,168 +35,160 @@
   "confirmado": false,
   "oportunidade": true,
   "claude": {
-   "produto": "organizador de ferramentas",
-   "saturacao": 45,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 79.9,
-   "margem": "boa",
-   "riscos": [
-    "Cubagem volumosa dependendo do modelo físico",
-    "Competição com organizadores plásticos genéricos de lojas de utilidades"
-   ],
-   "angulo_anuncio": "Transformação 'antes e depois' de um espaço caótico em uma bancada de ferramentas perfeita e organizada (formato ASMR)",
-   "veredito": "testar",
-   "motivo": "Nicho de organização e arrumação gera retenção orgânica altíssima na plataforma, permitindo criativos atrativos e ticket acessível."
-  },
-  "sat_claude": 45
- },
- "medidor a laser": {
-  "g_trends": 31.535714285714285,
-  "interesse": 31,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 50,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true,
-  "claude": {
    "produto": "medidor a laser",
-   "saturacao": 50,
+   "saturacao": 45,
    "concorrencia_tiktok_shop": "medio",
    "preco_sugerido_brl": 89.9,
    "margem": "boa",
    "riscos": [
-    "Reclamações sobre precisão em modelos de entrada",
-    "Público comprador concentrado em corretores, arquitetos e hobistas de reforma"
+    "precisão questionada por profissionais se o produto for de entrada",
+    "público leigo achar desnecessário frente à trena manual"
    ],
-   "angulo_anuncio": "Adeus à trena tradicional: medindo áreas e cômodos inteiros sozinho com apenas um clique",
+   "angulo_anuncio": "Comparativo 'trena tradicional que dobra vs medição instantânea com um clique' medindo cômodos inteiros em segundos.",
    "veredito": "testar",
-   "motivo": "Produto com forte efeito gadget, demonstração visual impactante em vídeo rápido e margem suficiente para cobrir tráfego e comissões."
+   "motivo": "Produto compacto, de frete barato e com demonstração em vídeo extremamente satisfatória para reformas, decoração e corretores."
   },
-  "sat_claude": 50
+  "sat_claude": 45
  },
- "serra tico-tico": {
-  "g_trends": 3.1234866828087164,
-  "interesse": 22,
+ "Nível laser autonivelante 360 graus com tripé": {
+  "novo": true,
+  "g_trends": 6.928571428571429,
+  "interesse": 6,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 60,
+  "saturacao": 55,
+  "score": 45,
+  "confirmado": false,
+  "oportunidade": true,
+  "claude": {
+   "produto": "Nível laser autonivelante 360 graus com tripé",
+   "saturacao": 55,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 169.9,
+   "margem": "boa",
+   "riscos": [
+    "fragilidade do prisma laser e tripé durante o transporte",
+    "necessidade de calibragem de fábrica confiável"
+   ],
+   "angulo_anuncio": "Vídeo satisfatório no escuro mostrando as linhas verdes alinhando quadros, revestimentos e prateleiras perfeitamente retas.",
+   "veredito": "testar",
+   "motivo": "Altíssimo potencial de viralização visual com luz verde marcando o ambiente; produto queridinho de criadores de conteúdo de reforma e 'faça você mesmo'."
+  },
+  "sat_claude": 55
+ },
+ "kit brocas sds plus": {
+  "g_trends": 1.6724738675958188,
+  "interesse": 3,
+  "sustentado": false,
+  "crescimento": 67,
+  "saturacao": 40,
   "score": 40,
   "confirmado": false,
   "oportunidade": true,
   "claude": {
-   "produto": "serra tico-tico",
-   "saturacao": 60,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 149.9,
-   "margem": "ok",
+   "produto": "kit brocas sds plus",
+   "saturacao": 40,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 49.9,
+   "margem": "baixa",
    "riscos": [
-    "Produto volumoso e pesado, onerando o frete",
-    "Barreira de segurança para o usuário leigo",
-    "Baixa compra por impulso"
+    "produto estritamente de busca/reposição",
+    "incompatibilidade com mandris comuns (requer encaixe SDS)",
+    "alta taxa de devolução por erro de compra de leigos"
    ],
-   "angulo_anuncio": "Cortes curvos e personalizações criativas em madeira para projetos DIY acessíveis em casa",
-   "veredito": "observar",
-   "motivo": "Não apresenta evidência clara de crescimento viral no TikTok Shop; a compra costuma ser planejada e decidida em canais de varejo tradicionais."
+   "angulo_anuncio": "Perfuração rápida em concreto armado sem travar nem quebrar a ponta.",
+   "veredito": "evitar",
+   "motivo": "Item puramente técnico de reposição sem apelo de novidade ou apelo emocional para feed do TikTok Shop; funciona apenas em marketplaces de busca ativa."
   },
-  "sat_claude": 60
- },
- "mini serra elétrica sem fio": {
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 75,
-  "score": 25,
-  "confirmado": false,
-  "oportunidade": false,
-  "claude": {
-   "produto": "mini serra elétrica sem fio",
-   "saturacao": 75,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 139.9,
-   "margem": "boa",
-   "riscos": [
-    "Risco de restrição/reprovação de criativos pelas políticas de segurança da plataforma",
-    "Produto já amplamente explorado em ciclos anteriores de dropshipping",
-    "Qualidade instável das baterias importadas"
-   ],
-   "angulo_anuncio": "Poda rápida de galhos grossos e lenha no quintal sem esforço e com uma mão só",
-   "veredito": "observar",
-   "motivo": "Produto com bom apelo visual, porém com saturação avançada de criativos e potenciais barreiras na moderação de anúncios de lâminas/corte."
-  },
-  "sat_claude": 75
+  "sat_claude": 40
  },
  "parafusadeira sem fio": {
-  "g_trends": 5.667953667953668,
+  "g_trends": 4.7051333068046155,
   "interesse": 25,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 85,
-  "score": 15,
+  "saturacao": 65,
+  "score": 35,
   "confirmado": false,
   "oportunidade": false,
   "claude": {
    "produto": "parafusadeira sem fio",
-   "saturacao": 85,
-   "concorrencia_tiktok_shop": "muitos",
-   "preco_sugerido_brl": 129.9,
+   "saturacao": 65,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 149.9,
    "margem": "ok",
    "riscos": [
-    "Mercado altamente saturado e guerra de preços com marketplaces tradicionais",
-    "Custo logístico elevado pelo peso",
-    "Índice de pós-venda e garantia por bateria/motor"
+    "garantia e assistência técnica para baterias",
+    "concorrência com grandes marcas consolidadas",
+    "custo logístico por peso"
    ],
-   "angulo_anuncio": "Montagem completa de móveis e consertos domésticos sem esforço físico em minutos",
-   "veredito": "observar",
-   "motivo": "Demanda existe, mas o mercado está abarrotado de marcas consagradas e modelos genéricos, comprimindo margens e encarecendo o CAC."
+   "angulo_anuncio": "Demonstração prática de montagem rápida de móveis e teste de torque furando madeira dura sem esforço.",
+   "veredito": "testar",
+   "motivo": "Ferramenta com forte apelo visual de utilidade doméstica e DIY; kits completos com maleta e pontas geram alta percepção de valor e compra por impulso."
   },
-  "sat_claude": 85
+  "sat_claude": 65
  },
  "aspirador portátil": {
-  "g_trends": 1.1902630344886387,
-  "interesse": 61,
-  "sustentado": true,
-  "crescimento": 19,
+  "g_trends": 1.241839017486189,
+  "interesse": 60,
+  "sustentado": false,
+  "crescimento": 24,
   "saturacao": null,
-  "score": 10,
+  "score": 12,
   "confirmado": false,
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 1.0924616784489396,
-  "interesse": 69,
+  "g_trends": 1.1181467181467182,
+  "interesse": 70,
   "sustentado": true,
-  "crescimento": 9,
+  "crescimento": 12,
   "saturacao": null,
-  "score": 4,
+  "score": 6,
   "confirmado": false,
   "oportunidade": false
  },
  "chave catraca": {
-  "g_trends": 1.0646162147578577,
-  "interesse": 69,
+  "g_trends": 1.0264001973846533,
+  "interesse": 64,
   "sustentado": true,
-  "crescimento": 6,
+  "crescimento": 3,
   "saturacao": null,
-  "score": 3,
-  "confirmado": false,
-  "oportunidade": false
- },
- "esmerilhadeira": {
-  "g_trends": 1.0168880341366668,
-  "interesse": 75,
-  "sustentado": true,
-  "crescimento": 2,
-  "saturacao": null,
-  "score": 1,
+  "score": 2,
   "confirmado": false,
   "oportunidade": false
  },
  "espaçador e nivelador de piso": {
-  "g_trends": 0.3902439024390244,
+  "g_trends": 0.4878048780487805,
   "interesse": 0,
   "sustentado": false,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "esmerilhadeira": {
+  "g_trends": 1.0115702479338844,
+  "interesse": 76,
+  "sustentado": true,
+  "crescimento": 1,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "mini serra elétrica sem fio": {
+  "g_trends": 0.2,
+  "interesse": 0,
+  "sustentado": false,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "organizador de ferramentas": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
@@ -236,7 +202,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Gabarito copiador de contorno para pisos e azulejos": {
+ "Trena laser digital com fita métrica 2 em 1": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -244,7 +210,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Caneta detectora de voltagem sem contato com display": {
+ "Esquadro multifuncional com gabarito de furação": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -252,7 +218,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Adaptador rebitador para furadeira e parafusadeira": {
+ "Adaptador de rebite para parafusadeira elétrica": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -260,29 +226,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Kit extrator de parafusos espanados e danificados": {
-  "novo": true,
-  "g_trends": 0.3902439024390244,
-  "interesse": 0,
-  "sustentado": false,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Trena a laser com fita métrica digital integrada": {
-  "novo": true,
-  "g_trends": 0.3902439024390244,
-  "interesse": 0,
-  "sustentado": false,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Mini motosserra elétrica portátil a bateria": {
+ "Gabarito copiador e duplicador de contornos": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -290,7 +234,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Alicate desencapador e crimpador automático de cabos": {
+ "Extrator e removedor de parafusos danificados": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -298,18 +242,31 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Nível a laser autonivelante 360 com base magnética": {
+ "Bomba de desentupimento de alta pressão a vácuo": {
   "novo": true,
-  "g_trends": 0.3902439024390244,
-  "interesse": 0,
-  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "confirmado": false,
   "oportunidade": false
  },
- "Esquadro multi-ângulos 3D em liga de alumínio": {
+ "Caneta de teste de voltagem e indução sem contato": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Pulverizador e pistola de pintura elétrica portátil": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Localizador magnético de vigas, fios e canos na parede": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
