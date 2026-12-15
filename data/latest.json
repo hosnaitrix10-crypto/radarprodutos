@@ -1,167 +1,85 @@
 {
- "serra tico-tico": {
-  "g_trends": 2.750524109014675,
-  "interesse": 20,
+ "parafusadeira sem fio": {
+  "g_trends": 5.073170731707317,
+  "interesse": 12,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 30,
-  "score": 70,
+  "saturacao": null,
+  "score": 50,
   "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "serra tico-tico",
-   "saturacao": 30,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 179.9,
-   "margem": "ok",
-   "riscos": [
-    "risco de segurança/acidentes reduz alcance orgânico em vídeos",
-    "não é produto de compra por impulso",
-    "custo de devolução elevado devido ao peso"
-   ],
-   "angulo_anuncio": "Corte preciso em curvas para projetos criativos de artesanato e marcenaria caseira.",
-   "veredito": "observar",
-   "motivo": "Demanda é majoritariamente de busca planejada e não descoberta espontânea no feed; ticket e riscos operacionais exigem cautela no TikTok Shop."
-  },
-  "sat_claude": 30
+  "oportunidade": true
  },
  "medidor a laser": {
-  "g_trends": 29.25,
-  "interesse": 28,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 45,
-  "score": 55,
-  "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "medidor a laser",
-   "saturacao": 45,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 89.9,
-   "margem": "boa",
-   "riscos": [
-    "precisão questionada por profissionais se o produto for de entrada",
-    "público leigo achar desnecessário frente à trena manual"
-   ],
-   "angulo_anuncio": "Comparativo 'trena tradicional que dobra vs medição instantânea com um clique' medindo cômodos inteiros em segundos.",
-   "veredito": "testar",
-   "motivo": "Produto compacto, de frete barato e com demonstração em vídeo extremamente satisfatória para reformas, decoração e corretores."
-  },
-  "sat_claude": 45
- },
- "Nível laser autonivelante 360 graus com tripé": {
-  "novo": true,
-  "g_trends": 6.928571428571429,
-  "interesse": 6,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 55,
-  "score": 45,
-  "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "Nível laser autonivelante 360 graus com tripé",
-   "saturacao": 55,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 169.9,
-   "margem": "boa",
-   "riscos": [
-    "fragilidade do prisma laser e tripé durante o transporte",
-    "necessidade de calibragem de fábrica confiável"
-   ],
-   "angulo_anuncio": "Vídeo satisfatório no escuro mostrando as linhas verdes alinhando quadros, revestimentos e prateleiras perfeitamente retas.",
-   "veredito": "testar",
-   "motivo": "Altíssimo potencial de viralização visual com luz verde marcando o ambiente; produto queridinho de criadores de conteúdo de reforma e 'faça você mesmo'."
-  },
-  "sat_claude": 55
- },
- "kit brocas sds plus": {
-  "g_trends": 1.6724738675958188,
-  "interesse": 3,
-  "sustentado": false,
-  "crescimento": 67,
-  "saturacao": 40,
-  "score": 40,
-  "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "kit brocas sds plus",
-   "saturacao": 40,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 49.9,
-   "margem": "baixa",
-   "riscos": [
-    "produto estritamente de busca/reposição",
-    "incompatibilidade com mandris comuns (requer encaixe SDS)",
-    "alta taxa de devolução por erro de compra de leigos"
-   ],
-   "angulo_anuncio": "Perfuração rápida em concreto armado sem travar nem quebrar a ponta.",
-   "veredito": "evitar",
-   "motivo": "Item puramente técnico de reposição sem apelo de novidade ou apelo emocional para feed do TikTok Shop; funciona apenas em marketplaces de busca ativa."
-  },
-  "sat_claude": 40
- },
- "parafusadeira sem fio": {
-  "g_trends": 4.7051333068046155,
+  "g_trends": 25.857142857142858,
   "interesse": 25,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 65,
-  "score": 35,
+  "saturacao": null,
+  "score": 50,
   "confirmado": false,
-  "oportunidade": false,
-  "claude": {
-   "produto": "parafusadeira sem fio",
-   "saturacao": 65,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 149.9,
-   "margem": "ok",
-   "riscos": [
-    "garantia e assistência técnica para baterias",
-    "concorrência com grandes marcas consolidadas",
-    "custo logístico por peso"
-   ],
-   "angulo_anuncio": "Demonstração prática de montagem rápida de móveis e teste de torque furando madeira dura sem esforço.",
-   "veredito": "testar",
-   "motivo": "Ferramenta com forte apelo visual de utilidade doméstica e DIY; kits completos com maleta e pontas geram alta percepção de valor e compra por impulso."
-  },
-  "sat_claude": 65
+  "oportunidade": true
+ },
+ "serra tico-tico": {
+  "g_trends": 2.8347964884277737,
+  "interesse": 15,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "confirmado": false,
+  "oportunidade": true
+ },
+ "organizador de ferramentas": {
+  "g_trends": 8.347826086956522,
+  "interesse": 17,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "confirmado": false,
+  "oportunidade": true
  },
  "aspirador portátil": {
-  "g_trends": 1.241839017486189,
-  "interesse": 60,
+  "g_trends": 1.3155006127777482,
+  "interesse": 54,
   "sustentado": false,
-  "crescimento": 24,
+  "crescimento": 32,
   "saturacao": null,
-  "score": 12,
+  "score": 16,
   "confirmado": false,
-  "oportunidade": false
+  "oportunidade": true
  },
  "lixadeira orbital": {
-  "g_trends": 1.1181467181467182,
-  "interesse": 70,
-  "sustentado": true,
-  "crescimento": 12,
+  "g_trends": 1.064912641315519,
+  "interesse": 57,
+  "sustentado": false,
+  "crescimento": 6,
   "saturacao": null,
-  "score": 6,
+  "score": 3,
   "confirmado": false,
   "oportunidade": false
  },
  "chave catraca": {
-  "g_trends": 1.0264001973846533,
-  "interesse": 64,
+  "g_trends": 1.024670992338429,
+  "interesse": 61,
   "sustentado": true,
-  "crescimento": 3,
+  "crescimento": 2,
   "saturacao": null,
-  "score": 2,
+  "score": 1,
   "confirmado": false,
   "oportunidade": false
  },
  "espaçador e nivelador de piso": {
-  "g_trends": 0.4878048780487805,
+  "g_trends": 0.3902439024390244,
   "interesse": 0,
   "sustentado": false,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "kit brocas sds plus": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
@@ -169,26 +87,16 @@
   "oportunidade": false
  },
  "esmerilhadeira": {
-  "g_trends": 1.0115702479338844,
-  "interesse": 76,
+  "g_trends": 0.9957521093977305,
+  "interesse": 75,
   "sustentado": true,
-  "crescimento": 1,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "mini serra elétrica sem fio": {
-  "g_trends": 0.2,
-  "interesse": 0,
-  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "confirmado": false,
   "oportunidade": false
  },
- "organizador de ferramentas": {
+ "mini serra elétrica sem fio": {
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
@@ -196,78 +104,6 @@
   "oportunidade": false
  },
  "lanterna led de trabalho": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Trena laser digital com fita métrica 2 em 1": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Esquadro multifuncional com gabarito de furação": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Adaptador de rebite para parafusadeira elétrica": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Gabarito copiador e duplicador de contornos": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Extrator e removedor de parafusos danificados": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Bomba de desentupimento de alta pressão a vácuo": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Caneta de teste de voltagem e indução sem contato": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Pulverizador e pistola de pintura elétrica portátil": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Localizador magnético de vigas, fios e canos na parede": {
-  "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
