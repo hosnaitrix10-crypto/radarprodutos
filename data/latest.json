@@ -1,7 +1,7 @@
 {
  "parafusadeira sem fio": {
-  "g_trends": 5.073170731707317,
-  "interesse": 12,
+  "g_trends": 2.83982683982684,
+  "interesse": 21,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -10,8 +10,8 @@
   "oportunidade": true
  },
  "medidor a laser": {
-  "g_trends": 25.857142857142858,
-  "interesse": 25,
+  "g_trends": 2.5087108013937285,
+  "interesse": 5,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -20,8 +20,8 @@
   "oportunidade": true
  },
  "serra tico-tico": {
-  "g_trends": 2.8347964884277737,
-  "interesse": 15,
+  "g_trends": 2.3573560767590616,
+  "interesse": 24,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -30,8 +30,18 @@
   "oportunidade": true
  },
  "organizador de ferramentas": {
-  "g_trends": 8.347826086956522,
-  "interesse": 17,
+  "g_trends": 3.793103448275862,
+  "interesse": 13,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "confirmado": false,
+  "oportunidade": true
+ },
+ "lanterna led de trabalho": {
+  "g_trends": 7.25,
+  "interesse": 6,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -40,28 +50,38 @@
   "oportunidade": true
  },
  "aspirador portátil": {
-  "g_trends": 1.3155006127777482,
-  "interesse": 54,
+  "g_trends": 1.2174312347889975,
+  "interesse": 58,
   "sustentado": false,
-  "crescimento": 32,
+  "crescimento": 22,
   "saturacao": null,
-  "score": 16,
+  "score": 11,
   "confirmado": false,
-  "oportunidade": true
+  "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 1.064912641315519,
-  "interesse": 57,
-  "sustentado": false,
-  "crescimento": 6,
+  "g_trends": 1.1176613098602923,
+  "interesse": 61,
+  "sustentado": true,
+  "crescimento": 12,
   "saturacao": null,
-  "score": 3,
+  "score": 6,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "esmerilhadeira": {
+  "g_trends": 1.0358426185946794,
+  "interesse": 76,
+  "sustentado": true,
+  "crescimento": 4,
+  "saturacao": null,
+  "score": 2,
   "confirmado": false,
   "oportunidade": false
  },
  "chave catraca": {
-  "g_trends": 1.024670992338429,
-  "interesse": 61,
+  "g_trends": 1.0199247211574987,
+  "interesse": 65,
   "sustentado": true,
   "crescimento": 2,
   "saturacao": null,
@@ -70,9 +90,6 @@
   "oportunidade": false
  },
  "espaçador e nivelador de piso": {
-  "g_trends": 0.3902439024390244,
-  "interesse": 0,
-  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
@@ -86,16 +103,6 @@
   "confirmado": false,
   "oportunidade": false
  },
- "esmerilhadeira": {
-  "g_trends": 0.9957521093977305,
-  "interesse": 75,
-  "sustentado": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
  "mini serra elétrica sem fio": {
   "crescimento": 0,
   "saturacao": null,
@@ -103,7 +110,86 @@
   "confirmado": false,
   "oportunidade": false
  },
- "lanterna led de trabalho": {
+ "Trena a laser com fita métrica 3 em 1": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Chave hidráulica multifuncional 8 em 1 para torneiras e pias": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Gabarito duplicador de contorno multifuncional": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Nível a laser autonivelante 360 graus com linhas cruzadas": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Caneta detectora de voltagem e tensão sem contato": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Adaptador rebitador para furadeira e parafusadeira": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Esquadro articulado multiângulo para furação de pisos": {
+  "novo": true,
+  "g_trends": 0.2601626016260163,
+  "interesse": 0,
+  "sustentado": false,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Mini motosserra portátil a bateria de lítio": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Kit extrator de parafusos espanados e danificados": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Cortador de chapas metálicas acoplável para furadeira": {
+  "novo": true,
+  "g_trends": 0.3902439024390244,
+  "interesse": 0,
+  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
