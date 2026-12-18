@@ -1,7 +1,33 @@
 {
+ "serra tico-tico": {
+  "g_trends": 3.734406438631791,
+  "interesse": 24,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 30,
+  "score": 70,
+  "confirmado": false,
+  "oportunidade": true,
+  "claude": {
+   "produto": "serra tico-tico",
+   "saturacao": 30,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 189.9,
+   "margem": "baixa",
+   "riscos": [
+    "Baixo apelo de compra por impulso no feed",
+    "Frete volumoso e pesado que corrói margens",
+    "Risco de devoluções por uso inadequado e questões de segurança"
+   ],
+   "angulo_anuncio": "Cortes curvos e projetos DIY criativos em madeira explicados de forma simples para iniciantes",
+   "veredito": "evitar",
+   "motivo": "Ferramenta técnica e pesada, sem tração típica de consumo por impulso no TikTok Shop Brasil, com alto custo logístico e público muito específico."
+  },
+  "sat_claude": 30
+ },
  "organizador de ferramentas": {
-  "g_trends": 8.231559290382819,
-  "interesse": 19,
+  "g_trends": 40.07142857142857,
+  "interesse": 39,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 40,
@@ -11,22 +37,22 @@
   "claude": {
    "produto": "organizador de ferramentas",
    "saturacao": 40,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 69.9,
-   "margem": "ok",
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 89.9,
+   "margem": "boa",
    "riscos": [
-    "Custo de frete elevado se o produto for volumoso",
-    "Danificação de peças plásticas no transporte"
+    "Frete cúbico/volumétrico elevado se a embalagem for muito rígida e grande",
+    "Risco de avarias e quebras de travas plásticas durante o transporte"
    ],
-   "angulo_anuncio": "Vídeo satisfatório de transformação de uma caixa de ferramentas bagunçada para um espaço perfeitamente organizado.",
+   "angulo_anuncio": "Transformação 'antes e depois' de uma gaveta ou oficina caótica para um espaço impecável e categorizado",
    "veredito": "testar",
-   "motivo": "Conteúdos de organização têm alto engajamento orgânico no TikTok e há menor concorrência direta no TikTok Shop."
+   "motivo": "Conteúdo de organização performa com altas taxas de retenção e viralização no TikTok, com bom interesse inicial (39) e ótima margem para kits modulares."
   },
   "sat_claude": 40
  },
  "medidor a laser": {
-  "g_trends": 31.464285714285715,
-  "interesse": 30,
+  "g_trends": 23.678571428571427,
+  "interesse": 23,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 45,
@@ -36,74 +62,22 @@
   "claude": {
    "produto": "medidor a laser",
    "saturacao": 45,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 89.9,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 79.9,
    "margem": "boa",
    "riscos": [
-    "Erros de precisão sob luz solar direta",
-    "Dificuldade de uso por clientes leigos"
+    "Dúvidas do consumidor quanto à calibração e precisão em ambientes muito iluminados",
+    "Dependência de pilhas ou bateria de curta duração em modelos de entrada"
    ],
-   "angulo_anuncio": "Comparativo direto de velocidade: medir um cômodo inteiro com trena manual vs medir em 2 segundos com o medidor a laser.",
+   "angulo_anuncio": "Comparativo 'aposente a trena tradicional': medindo cômodos inteiros sozinho com apenas um clique",
    "veredito": "testar",
-   "motivo": "Produto com excelente apelo visual ('efeito uau'), alto valor percebido e boa margem para importação/revenda."
+   "motivo": "Forte apelo visual para vídeos curtos (efeito 'satisfying' e tecnologia prática), boa margem unitária e excelente compra por impulso para hobbistas e profissionais."
   },
   "sat_claude": 45
  },
  "parafusadeira sem fio": {
-  "g_trends": 7.731459797033568,
-  "interesse": 21,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 65,
-  "score": 35,
-  "confirmado": false,
-  "oportunidade": false,
-  "claude": {
-   "produto": "parafusadeira sem fio",
-   "saturacao": 65,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 99.9,
-   "margem": "ok",
-   "riscos": [
-    "Reclamações sobre baixo torque em modelos muito baratos",
-    "Bateria de baixa durabilidade",
-    "Concorrência forte de marcas já consolidadas no mercado"
-   ],
-   "angulo_anuncio": "Demonstração prática e rápida de montagem de móveis sem esforço físico, mostrando o 'antes e depois' da facilidade.",
-   "veredito": "testar",
-   "motivo": "Possui alto apelo visual para vídeos curtos de utilidade doméstica/DIY e bom crescimento, ideal para modelos portáteis/recarregáveis via USB."
-  },
-  "sat_claude": 65
- },
- "serra tico-tico": {
-  "g_trends": 1.865612648221344,
-  "interesse": 14,
-  "sustentado": false,
-  "crescimento": 87,
-  "saturacao": 60,
-  "score": 35,
-  "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "serra tico-tico",
-   "saturacao": 60,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 189.9,
-   "margem": "baixa",
-   "riscos": [
-    "Possíveis restrições da política de segurança do TikTok para anúncios com ferramentas de corte",
-    "Frete pesado e caro",
-    "Alto índice de devolução por mau uso do cliente"
-   ],
-   "angulo_anuncio": "Cortes precisos e criativos em madeira para projetos artesanais de DIY.",
-   "veredito": "evitar",
-   "motivo": "Produto de compra intencional e uso técnico, pesado para frete e com baixa conversão por impulso no feed do TikTok."
-  },
-  "sat_claude": 60
- },
- "lanterna led de trabalho": {
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
+  "g_trends": 4.149328023892484,
+  "interesse": 18,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 75,
@@ -111,34 +85,35 @@
   "confirmado": false,
   "oportunidade": false,
   "claude": {
-   "produto": "lanterna led de trabalho",
+   "produto": "parafusadeira sem fio",
    "saturacao": 75,
    "concorrencia_tiktok_shop": "muitos",
-   "preco_sugerido_brl": 39.9,
-   "margem": "baixa",
+   "preco_sugerido_brl": 129.9,
+   "margem": "ok",
    "riscos": [
-    "Ticket médio muito baixo inviabilizando custos com tráfego",
-    "Saturação de lanternas COB/chaveiro genéricas no mercado"
+    "Alta taxa de devolução em modelos genéricos de baixa voltagem",
+    "Margens espremidas pela concorrência direta de importadores",
+    "Custo logístico de frete por conta de peso/baterias"
    ],
-   "angulo_anuncio": "Uso prático hands-free em emergências automotivas no escuro ou reparos sob a pia.",
+   "angulo_anuncio": "Demonstração prática de montagem rápida de móveis e consertos domésticos sem esforço físico",
    "veredito": "observar",
-   "motivo": "Apesar do crescimento de busca, o nível de interesse absoluto ainda é extremamente baixo (4) e o mercado está saturado de opções baratas em outros canais."
+   "motivo": "Produto com alta saturação e guerra de preços no e-commerce brasileiro; para performar no TikTok Shop requer kits com alto valor percebido (maleta com acessórios)."
   },
   "sat_claude": 75
  },
  "aspirador portátil": {
-  "g_trends": 1.2788334472545,
-  "interesse": 62,
-  "sustentado": true,
-  "crescimento": 28,
+  "g_trends": 1.1973406842873358,
+  "interesse": 32,
+  "sustentado": false,
+  "crescimento": 20,
   "saturacao": null,
-  "score": 14,
+  "score": 10,
   "confirmado": false,
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 1.10178716177095,
-  "interesse": 63,
+  "g_trends": 1.1048786236153665,
+  "interesse": 72,
   "sustentado": true,
   "crescimento": 10,
   "saturacao": null,
@@ -147,12 +122,12 @@
   "oportunidade": false
  },
  "esmerilhadeira": {
-  "g_trends": 1.0335610335610337,
-  "interesse": 77,
+  "g_trends": 1.0593775971927233,
+  "interesse": 76,
   "sustentado": true,
-  "crescimento": 3,
+  "crescimento": 6,
   "saturacao": null,
-  "score": 2,
+  "score": 3,
   "confirmado": false,
   "oportunidade": false
  },
@@ -177,10 +152,97 @@
   "confirmado": false,
   "oportunidade": false
  },
+ "lanterna led de trabalho": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
  "chave catraca": {
-  "g_trends": 0.9804372842347526,
-  "interesse": 52,
+  "g_trends": 1.011602610587382,
+  "interesse": 49,
   "sustentado": false,
+  "crescimento": 1,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Gabarito copiador de contorno multifuncional": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Chave hidráulica multifuncional para pias": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Aplicador e raspador de silicone 3 em 1": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Extensor de torneira giratório 1080 graus": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Nível a laser autonivelante 360°": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Trena digital a laser de bolso": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Caneta detectora de tensão sem contato": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Kit extrator de parafusos danificados": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Parafusadeira elétrica de precisão recarregável": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Detector digital de vigas e canos na parede": {
+  "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
