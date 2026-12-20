@@ -1,7 +1,58 @@
 {
+ "organizador de ferramentas": {
+  "g_trends": 5.993031358885017,
+  "interesse": 22,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 30,
+  "score": 70,
+  "confirmado": false,
+  "oportunidade": true,
+  "claude": {
+   "produto": "organizador de ferramentas",
+   "saturacao": 30,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 79.9,
+   "margem": "boa",
+   "riscos": [
+    "Dimensões volumétricas que podem encarecer a cubagem do frete",
+    "Variações de material frágil que demandam embalagem reforçada contra quebras"
+   ],
+   "angulo_anuncio": "Transformando o caos de ferramentas espalhadas na bancada dos sonhos com este organizador inteligente",
+   "veredito": "testar",
+   "motivo": "Interesse consistente (22), forte aderência ao formato de vídeos 'satisfatórios' de organização e baixa concorrência qualificada ofertando modelos modulares no TikTok Shop Brasil."
+  },
+  "sat_claude": 30
+ },
  "serra tico-tico": {
-  "g_trends": 2.6768777614138437,
-  "interesse": 19,
+  "g_trends": 2.5935036266162093,
+  "interesse": 17,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 35,
+  "score": 65,
+  "confirmado": false,
+  "oportunidade": true,
+  "claude": {
+   "produto": "serra tico-tico",
+   "saturacao": 35,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 189.9,
+   "margem": "ok",
+   "riscos": [
+    "Restrições e desmonetização de anúncios pelas diretrizes de segurança da plataforma para ferramentas de corte",
+    "Ticket médio mais alto exigindo maior consideração de compra",
+    "Logística e frete mais caros devido ao peso do equipamento"
+   ],
+   "angulo_anuncio": "Transforme sobras de madeira em móveis incríveis cortando curvas e desenhos perfeitos sem esforço",
+   "veredito": "evitar",
+   "motivo": "Interesse mediano (17) combinado a barreiras de segurança de conteúdo na exibição de lâminas móveis e baixa tração histórica para ferramentas pesadas no TikTok Shop Brasil."
+  },
+  "sat_claude": 35
+ },
+ "espaçador e nivelador de piso": {
+  "g_trends": 4.571428571428571,
+  "interesse": 4,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 40,
@@ -9,25 +60,25 @@
   "confirmado": false,
   "oportunidade": true,
   "claude": {
-   "produto": "serra tico-tico",
+   "produto": "espaçador e nivelador de piso",
    "saturacao": 40,
    "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 189.9,
-   "margem": "ok",
+   "preco_sugerido_brl": 49.9,
+   "margem": "baixa",
    "riscos": [
-    "Baixa compra por impulso por se tratar de ferramenta perigosa e especializada",
-    "Peso e cubagem elevados encarecendo o frete",
-    "Exigência de assistência técnica e garantia formal"
+    "Baixo apelo para compra por impulso em feed",
+    "Custo de frete desproporcional ao valor do produto (volume plástico)",
+    "Público comprador majoritariamente B2B fora da dinâmica do TikTok Shop"
    ],
-   "angulo_anuncio": "Tutorial prático de corte curvo perfeito para criação de peças decorativas de madeira em casa",
-   "veredito": "observar",
-   "motivo": "Item de compra tipicamente planejada e técnica, sem tração de viralidade orgânica suficiente no TikTok Shop para justificar estoque sem audiência nichada prévia."
+   "angulo_anuncio": "O segredo dos azulejistas profissionais para assentar piso sem nenhum dente de forma rápida",
+   "veredito": "evitar",
+   "motivo": "Interesse residual muito baixo (4), margem unitária comprimida pelo peso/volume logístico e perfil técnico de produto que não converte bem em compras rápidas no TikTok Shop Brasil."
   },
   "sat_claude": 40
  },
- "organizador de ferramentas": {
-  "g_trends": 3.948896631823461,
-  "interesse": 14,
+ "medidor a laser": {
+  "g_trends": 30.464285714285715,
+  "interesse": 29,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 45,
@@ -35,48 +86,23 @@
   "confirmado": false,
   "oportunidade": true,
   "claude": {
-   "produto": "organizador de ferramentas",
+   "produto": "medidor a laser",
    "saturacao": 45,
    "concorrencia_tiktok_shop": "medio",
    "preco_sugerido_brl": 89.9,
-   "margem": "ok",
+   "margem": "boa",
    "riscos": [
-    "Frete cúbico alto caso o modelo seja caixa plástica rígida",
-    "Margens comprimidas se comparadas a bolsas de tecido maleável"
+    "Necessidade de reforçar a precisão do produto para evitar desconfiança do usuário",
+    "Dependência de demonstrações visuais claras nos primeiros 3 segundos de vídeo"
    ],
-   "angulo_anuncio": "Transformação 'antes e depois' de um porta-malas ou armário caótico para organização impecável no estilo satisfatório",
-   "veredito": "observar",
-   "motivo": "O nicho de organização rende bons criativos visuais, porém o custo de frete volumétrico no Brasil reduz a rentabilidade líquida para modelos rígidos."
+   "angulo_anuncio": "Jogue fora sua trena manual: como medir cômodos inteiros sozinho em apenas 1 segundo com precisão milimétrica",
+   "veredito": "testar",
+   "motivo": "Registra o maior interesse relativo do lote (29), possui forte apelo de 'gadget' com efeito visual imediato ideal para TikTok, além de ser leve para envio e proporcionar margem atrativa."
   },
   "sat_claude": 45
  },
- "medidor a laser": {
-  "g_trends": 25.392857142857142,
-  "interesse": 24,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 50,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "medidor a laser",
-   "saturacao": 50,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 79.9,
-   "margem": "boa",
-   "riscos": [
-    "Público comprador concentrado em nicho de reformas/marcenaria",
-    "Devoluções causadas por dúvidas de operação ou calibragem pelo usuário"
-   ],
-   "angulo_anuncio": "Comparativo 'dor vs alívio': medindo cômodos e tetos sozinho em 1 segundo contra o perrengue da trena de fita entortando",
-   "veredito": "testar",
-   "motivo": "Produto com apelo visual 'satisfatório' imediato em vídeo curto, baixo custo unitário, leve para frete e ticket acessível para conversão por impulso."
-  },
-  "sat_claude": 50
- },
  "parafusadeira sem fio": {
-  "g_trends": 7.397607318789585,
+  "g_trends": 8.94773519163763,
   "interesse": 22,
   "sustentado": false,
   "crescimento": 100,
@@ -88,16 +114,16 @@
    "produto": "parafusadeira sem fio",
    "saturacao": 75,
    "concorrencia_tiktok_shop": "muitos",
-   "preco_sugerido_brl": 149.9,
+   "preco_sugerido_brl": 129.9,
    "margem": "ok",
    "riscos": [
-    "Alto índice de trocas por defeitos em baterias de baixo custo",
-    "Forte concorrência predatória de kits importados",
-    "Custo logístico por peso em devoluções"
+    "Concorrência predatória de preços com marketplaces tradicionais",
+    "Taxa moderada de devoluções e queixas sobre potência da bateria em modelos de entrada",
+    "Custos de aquisição de clientes (CAC) em alta para produtos de bricolagem genéricos"
    ],
-   "angulo_anuncio": "Demonstração rápida de montagem de móveis sem esforço e comparativo direto contra chaves manuais",
-   "veredito": "testar",
-   "motivo": "Apesar da concorrência elevada, tem forte apelo visual em vídeos práticos de faça-você-mesmo (DIY), performando bem quando ofertado em kits completos com maleta e pontas."
+   "angulo_anuncio": "Monte qualquer móvel ou faça reparos em casa sem esforço com este kit completo multifuncional",
+   "veredito": "observar",
+   "motivo": "Apesar do interesse sólido (22) e apelo visual comprovado, o nicho de parafusadeiras de entrada está amplamente saturado por grandes sellers importadores, exigindo diferenciais claros antes de investir."
   },
   "sat_claude": 75
  },
@@ -114,32 +140,42 @@
    "produto": "lanterna led de trabalho",
    "saturacao": 85,
    "concorrencia_tiktok_shop": "muitos",
-   "preco_sugerido_brl": 39.9,
+   "preco_sugerido_brl": 29.9,
    "margem": "baixa",
    "riscos": [
-    "Extrema saturação do modelo mini COB magnético no mercado",
-    "Preços esmagados em marketplaces inviabilizando investimento em tráfego pago",
-    "Baterias com baixa durabilidade gerando avaliações negativas"
+    "Fadiga criativa extrema (produto viral amplamente explorado nos últimos anos)",
+    "Guerra de preços de centavos inviabilizando margem com tráfego pago",
+    "Baixa durabilidade gerando avaliações negativas na loja"
    ],
-   "angulo_anuncio": "Teste de iluminação no breu total acoplada pelo ímã no capô do carro durante emergência noturna",
+   "angulo_anuncio": "A mini lanterna COB com imã e abridor que ilumina como farol de carro no seu chaveiro",
    "veredito": "evitar",
-   "motivo": "Produto ultrapassado e massivamente explorado por dropshippers e marketplaces nos últimos anos, sem diferencial competitivo ou margem viável para operação lucrativa no TikTok Shop."
+   "motivo": "Produto ultrapassado no formato de vídeos curtos, com interesse residual quase nulo (4) e saturação severa de fornecedores despejando estoque a preços irrisórios."
   },
   "sat_claude": 85
  },
  "aspirador portátil": {
-  "g_trends": 1.2866010174079432,
-  "interesse": 61,
-  "sustentado": true,
-  "crescimento": 29,
+  "g_trends": 1.1197580090746595,
+  "interesse": 35,
+  "sustentado": false,
+  "crescimento": 12,
   "saturacao": null,
-  "score": 14,
+  "score": 6,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "lixadeira orbital": {
+  "g_trends": 1.079057572557445,
+  "interesse": 65,
+  "sustentado": true,
+  "crescimento": 8,
+  "saturacao": null,
+  "score": 4,
   "confirmado": false,
   "oportunidade": false
  },
  "esmerilhadeira": {
-  "g_trends": 1.0569226649209986,
-  "interesse": 78,
+  "g_trends": 1.058538436833961,
+  "interesse": 80,
   "sustentado": true,
   "crescimento": 6,
   "saturacao": null,
@@ -147,30 +183,13 @@
   "confirmado": false,
   "oportunidade": false
  },
- "lixadeira orbital": {
-  "g_trends": 1.0461027473916027,
-  "interesse": 64,
-  "sustentado": true,
-  "crescimento": 5,
-  "saturacao": null,
-  "score": 2,
-  "confirmado": false,
-  "oportunidade": false
- },
  "chave catraca": {
-  "g_trends": 1.0338421246470517,
-  "interesse": 55,
-  "sustentado": false,
+  "g_trends": 1.0297755382501146,
+  "interesse": 69,
+  "sustentado": true,
   "crescimento": 3,
   "saturacao": null,
   "score": 2,
-  "confirmado": false,
-  "oportunidade": false
- },
- "espaçador e nivelador de piso": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
   "confirmado": false,
   "oportunidade": false
  },
@@ -188,7 +207,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Gabarito duplicador de contorno": {
+ "Gabarito copiador de contorno com trava": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -196,7 +215,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Kit removedor e aplicador de silicone 3 em 1": {
+ "Chave multifuncional para encanador 8 em 1": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -204,7 +223,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Chave multifuncional para pias e torneiras": {
+ "Removedor e aplicador de silicone 3 em 1": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -212,7 +231,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Nível laser 3D autonivelante": {
+ "Trena a laser digital 3 em 1": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -220,7 +239,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Alicate desencapador automático de fios": {
+ "Adaptador de rebite para parafusadeira": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -228,7 +247,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Trena laser digital com fita métrica integrada": {
+ "Mini motosserra portátil a bateria": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -236,7 +255,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Caneta detectora de tensão sem contato": {
+ "Lavadora de alta pressão portátil a bateria": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -244,7 +263,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Scanner de parede detector de canos e vigas": {
+ "Detector digital de vigas e fiação em parede": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -252,7 +271,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Esquadro 3D multifuncional para marcenaria": {
+ "Nível a laser autonivelante 360 graus": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -260,7 +279,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Gabarito guia de furação para dobradiças": {
+ "Parafusadeira elétrica de precisão recarregável": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
