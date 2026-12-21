@@ -1,181 +1,67 @@
 {
- "organizador de ferramentas": {
-  "g_trends": 5.993031358885017,
-  "interesse": 22,
+ "parafusadeira sem fio": {
+  "g_trends": 5.3430021754894845,
+  "interesse": 32,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 30,
-  "score": 70,
+  "saturacao": null,
+  "score": 50,
   "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "organizador de ferramentas",
-   "saturacao": 30,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 79.9,
-   "margem": "boa",
-   "riscos": [
-    "Dimensões volumétricas que podem encarecer a cubagem do frete",
-    "Variações de material frágil que demandam embalagem reforçada contra quebras"
-   ],
-   "angulo_anuncio": "Transformando o caos de ferramentas espalhadas na bancada dos sonhos com este organizador inteligente",
-   "veredito": "testar",
-   "motivo": "Interesse consistente (22), forte aderência ao formato de vídeos 'satisfatórios' de organização e baixa concorrência qualificada ofertando modelos modulares no TikTok Shop Brasil."
-  },
-  "sat_claude": 30
- },
- "serra tico-tico": {
-  "g_trends": 2.5935036266162093,
-  "interesse": 17,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 35,
-  "score": 65,
-  "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "serra tico-tico",
-   "saturacao": 35,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 189.9,
-   "margem": "ok",
-   "riscos": [
-    "Restrições e desmonetização de anúncios pelas diretrizes de segurança da plataforma para ferramentas de corte",
-    "Ticket médio mais alto exigindo maior consideração de compra",
-    "Logística e frete mais caros devido ao peso do equipamento"
-   ],
-   "angulo_anuncio": "Transforme sobras de madeira em móveis incríveis cortando curvas e desenhos perfeitos sem esforço",
-   "veredito": "evitar",
-   "motivo": "Interesse mediano (17) combinado a barreiras de segurança de conteúdo na exibição de lâminas móveis e baixa tração histórica para ferramentas pesadas no TikTok Shop Brasil."
-  },
-  "sat_claude": 35
- },
- "espaçador e nivelador de piso": {
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 40,
-  "score": 60,
-  "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "espaçador e nivelador de piso",
-   "saturacao": 40,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 49.9,
-   "margem": "baixa",
-   "riscos": [
-    "Baixo apelo para compra por impulso em feed",
-    "Custo de frete desproporcional ao valor do produto (volume plástico)",
-    "Público comprador majoritariamente B2B fora da dinâmica do TikTok Shop"
-   ],
-   "angulo_anuncio": "O segredo dos azulejistas profissionais para assentar piso sem nenhum dente de forma rápida",
-   "veredito": "evitar",
-   "motivo": "Interesse residual muito baixo (4), margem unitária comprimida pelo peso/volume logístico e perfil técnico de produto que não converte bem em compras rápidas no TikTok Shop Brasil."
-  },
-  "sat_claude": 40
+  "oportunidade": true
  },
  "medidor a laser": {
-  "g_trends": 30.464285714285715,
-  "interesse": 29,
+  "g_trends": 2.731707317073171,
+  "interesse": 6,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 45,
-  "score": 55,
+  "saturacao": null,
+  "score": 50,
   "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "medidor a laser",
-   "saturacao": 45,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 89.9,
-   "margem": "boa",
-   "riscos": [
-    "Necessidade de reforçar a precisão do produto para evitar desconfiança do usuário",
-    "Dependência de demonstrações visuais claras nos primeiros 3 segundos de vídeo"
-   ],
-   "angulo_anuncio": "Jogue fora sua trena manual: como medir cômodos inteiros sozinho em apenas 1 segundo com precisão milimétrica",
-   "veredito": "testar",
-   "motivo": "Registra o maior interesse relativo do lote (29), possui forte apelo de 'gadget' com efeito visual imediato ideal para TikTok, além de ser leve para envio e proporcionar margem atrativa."
-  },
-  "sat_claude": 45
+  "oportunidade": true
  },
- "parafusadeira sem fio": {
-  "g_trends": 8.94773519163763,
-  "interesse": 22,
+ "organizador de ferramentas": {
+  "g_trends": 40.285714285714285,
+  "interesse": 39,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 75,
-  "score": 25,
+  "saturacao": null,
+  "score": 50,
   "confirmado": false,
-  "oportunidade": false,
-  "claude": {
-   "produto": "parafusadeira sem fio",
-   "saturacao": 75,
-   "concorrencia_tiktok_shop": "muitos",
-   "preco_sugerido_brl": 129.9,
-   "margem": "ok",
-   "riscos": [
-    "Concorrência predatória de preços com marketplaces tradicionais",
-    "Taxa moderada de devoluções e queixas sobre potência da bateria em modelos de entrada",
-    "Custos de aquisição de clientes (CAC) em alta para produtos de bricolagem genéricos"
-   ],
-   "angulo_anuncio": "Monte qualquer móvel ou faça reparos em casa sem esforço com este kit completo multifuncional",
-   "veredito": "observar",
-   "motivo": "Apesar do interesse sólido (22) e apelo visual comprovado, o nicho de parafusadeiras de entrada está amplamente saturado por grandes sellers importadores, exigindo diferenciais claros antes de investir."
-  },
-  "sat_claude": 75
+  "oportunidade": true
  },
  "lanterna led de trabalho": {
   "g_trends": 4.571428571428571,
   "interesse": 4,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 85,
-  "score": 15,
+  "saturacao": null,
+  "score": 50,
   "confirmado": false,
-  "oportunidade": false,
-  "claude": {
-   "produto": "lanterna led de trabalho",
-   "saturacao": 85,
-   "concorrencia_tiktok_shop": "muitos",
-   "preco_sugerido_brl": 29.9,
-   "margem": "baixa",
-   "riscos": [
-    "Fadiga criativa extrema (produto viral amplamente explorado nos últimos anos)",
-    "Guerra de preços de centavos inviabilizando margem com tráfego pago",
-    "Baixa durabilidade gerando avaliações negativas na loja"
-   ],
-   "angulo_anuncio": "A mini lanterna COB com imã e abridor que ilumina como farol de carro no seu chaveiro",
-   "veredito": "evitar",
-   "motivo": "Produto ultrapassado no formato de vídeos curtos, com interesse residual quase nulo (4) e saturação severa de fornecedores despejando estoque a preços irrisórios."
-  },
-  "sat_claude": 85
+  "oportunidade": true
+ },
+ "serra tico-tico": {
+  "g_trends": 1.7949579831932774,
+  "interesse": 18,
+  "sustentado": false,
+  "crescimento": 79,
+  "saturacao": null,
+  "score": 40,
+  "confirmado": false,
+  "oportunidade": true
  },
  "aspirador portátil": {
-  "g_trends": 1.1197580090746595,
-  "interesse": 35,
+  "g_trends": 1.1614234141309954,
+  "interesse": 59,
   "sustentado": false,
-  "crescimento": 12,
+  "crescimento": 16,
   "saturacao": null,
-  "score": 6,
+  "score": 8,
   "confirmado": false,
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 1.079057572557445,
-  "interesse": 65,
-  "sustentado": true,
-  "crescimento": 8,
-  "saturacao": null,
-  "score": 4,
-  "confirmado": false,
-  "oportunidade": false
- },
- "esmerilhadeira": {
-  "g_trends": 1.058538436833961,
-  "interesse": 80,
+  "g_trends": 1.055950962029627,
+  "interesse": 68,
   "sustentado": true,
   "crescimento": 6,
   "saturacao": null,
@@ -183,13 +69,30 @@
   "confirmado": false,
   "oportunidade": false
  },
- "chave catraca": {
-  "g_trends": 1.0297755382501146,
-  "interesse": 69,
+ "esmerilhadeira": {
+  "g_trends": 1.0291599234956599,
+  "interesse": 77,
   "sustentado": true,
   "crescimento": 3,
   "saturacao": null,
   "score": 2,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "chave catraca": {
+  "g_trends": 1.0376400148003633,
+  "interesse": 68,
+  "sustentado": true,
+  "crescimento": 4,
+  "saturacao": null,
+  "score": 2,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "espaçador e nivelador de piso": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
   "confirmado": false,
   "oportunidade": false
  },
@@ -207,63 +110,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Gabarito copiador de contorno com trava": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Chave multifuncional para encanador 8 em 1": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Removedor e aplicador de silicone 3 em 1": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Trena a laser digital 3 em 1": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Adaptador de rebite para parafusadeira": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Mini motosserra portátil a bateria": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Lavadora de alta pressão portátil a bateria": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Detector digital de vigas e fiação em parede": {
+ "Gabarito copiador de contorno multifuncional": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -279,7 +126,63 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Parafusadeira elétrica de precisão recarregável": {
+ "Fita de vedação adesiva impermeável": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Trena laser digital com fita métrica": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Chave de bico multifuncional para encanamento": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Esmerilhadeira angular portátil sem fio": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Kit extrator de parafusos danificados": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Alicate decapador de fios automático": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Bomba de vácuo para sucção de solda": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Suporte magnético de pulso para parafusos": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
