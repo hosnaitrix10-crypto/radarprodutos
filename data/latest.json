@@ -1,7 +1,7 @@
 {
  "parafusadeira sem fio": {
-  "g_trends": 5.3430021754894845,
-  "interesse": 32,
+  "g_trends": 4.265466816647919,
+  "interesse": 24,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -10,28 +10,8 @@
   "oportunidade": true
  },
  "medidor a laser": {
-  "g_trends": 2.731707317073171,
-  "interesse": 6,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
- },
- "organizador de ferramentas": {
-  "g_trends": 40.285714285714285,
-  "interesse": 39,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
- },
- "lanterna led de trabalho": {
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
+  "g_trends": 21.392857142857142,
+  "interesse": 20,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -40,38 +20,38 @@
   "oportunidade": true
  },
  "serra tico-tico": {
-  "g_trends": 1.7949579831932774,
-  "interesse": 18,
+  "g_trends": 3.035793474817865,
+  "interesse": 20,
   "sustentado": false,
-  "crescimento": 79,
+  "crescimento": 100,
   "saturacao": null,
-  "score": 40,
+  "score": 50,
+  "confirmado": false,
+  "oportunidade": true
+ },
+ "organizador de ferramentas": {
+  "g_trends": 42.42857142857143,
+  "interesse": 41,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
   "confirmado": false,
   "oportunidade": true
  },
  "aspirador portátil": {
-  "g_trends": 1.1614234141309954,
-  "interesse": 59,
+  "g_trends": 1.1330394072996683,
+  "interesse": 55,
   "sustentado": false,
-  "crescimento": 16,
+  "crescimento": 13,
   "saturacao": null,
-  "score": 8,
+  "score": 6,
   "confirmado": false,
   "oportunidade": false
  },
- "lixadeira orbital": {
-  "g_trends": 1.055950962029627,
-  "interesse": 68,
-  "sustentado": true,
-  "crescimento": 6,
-  "saturacao": null,
-  "score": 3,
-  "confirmado": false,
-  "oportunidade": false
- },
- "esmerilhadeira": {
-  "g_trends": 1.0291599234956599,
-  "interesse": 77,
+ "chave catraca": {
+  "g_trends": 1.0281385281385282,
+  "interesse": 67,
   "sustentado": true,
   "crescimento": 3,
   "saturacao": null,
@@ -79,13 +59,23 @@
   "confirmado": false,
   "oportunidade": false
  },
- "chave catraca": {
-  "g_trends": 1.0376400148003633,
-  "interesse": 68,
+ "esmerilhadeira": {
+  "g_trends": 1.0217161638689987,
+  "interesse": 77,
   "sustentado": true,
-  "crescimento": 4,
+  "crescimento": 2,
   "saturacao": null,
-  "score": 2,
+  "score": 1,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "lixadeira orbital": {
+  "g_trends": 1.0232923131799534,
+  "interesse": 63,
+  "sustentado": true,
+  "crescimento": 2,
+  "saturacao": null,
+  "score": 1,
   "confirmado": false,
   "oportunidade": false
  },
@@ -110,7 +100,14 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Gabarito copiador de contorno multifuncional": {
+ "lanterna led de trabalho": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Gabarito copiador de contornos": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -118,7 +115,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Nível a laser autonivelante 360 graus": {
+ "Chave multifuncional para pia e encanamento 8 em 1": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -126,7 +123,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Fita de vedação adesiva impermeável": {
+ "Adaptador rebitador para parafusadeira": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -134,7 +131,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Trena laser digital com fita métrica": {
+ "Kit extrator de parafusos espanados": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -142,7 +139,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Chave de bico multifuncional para encanamento": {
+ "Adaptador de furadeira para serra sabre": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -150,7 +147,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Esmerilhadeira angular portátil sem fio": {
+ "Caneta detectora de tensão sem contato": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -158,7 +155,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Kit extrator de parafusos danificados": {
+ "Espátula aplicadora e raspadora de silicone 3 em 1": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -166,7 +163,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Alicate decapador de fios automático": {
+ "Mini motosserra portátil recarregável": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -174,7 +171,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Bomba de vácuo para sucção de solda": {
+ "Nível laser autonivelante 360 graus": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -182,7 +179,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Suporte magnético de pulso para parafusos": {
+ "Broca escalonada cônica de titânio": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
