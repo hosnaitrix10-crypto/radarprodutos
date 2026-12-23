@@ -1,57 +1,119 @@
 {
- "parafusadeira sem fio": {
-  "g_trends": 4.265466816647919,
+ "medidor a laser": {
+  "g_trends": 25.464285714285715,
   "interesse": 24,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
+  "saturacao": 45,
+  "score": 55,
   "confirmado": false,
-  "oportunidade": true
- },
- "medidor a laser": {
-  "g_trends": 21.392857142857142,
-  "interesse": 20,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
- },
- "serra tico-tico": {
-  "g_trends": 3.035793474817865,
-  "interesse": 20,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
+  "oportunidade": true,
+  "claude": {
+   "produto": "medidor a laser",
+   "saturacao": 45,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 99.9,
+   "margem": "boa",
+   "riscos": [
+    "Necessidade de demonstrar precisão real ao cliente",
+    "Público comprador no TikTok ser predominantemente amador"
+   ],
+   "angulo_anuncio": "Vídeo satisfatório estilo gadget mostrando a medição instantânea de cômodos sem precisar de trena tradicional.",
+   "veredito": "testar",
+   "motivo": "Possui forte efeito visual de 'tecnologia/gadget' perfeito para vídeos curtos e baixa saturação no TikTok Shop Brasil."
+  },
+  "sat_claude": 45
  },
  "organizador de ferramentas": {
-  "g_trends": 42.42857142857143,
-  "interesse": 41,
+  "g_trends": 16.75,
+  "interesse": 16,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": null,
+  "saturacao": 50,
   "score": 50,
   "confirmado": false,
-  "oportunidade": true
+  "oportunidade": true,
+  "claude": {
+   "produto": "organizador de ferramentas",
+   "saturacao": 50,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 79.9,
+   "margem": "boa",
+   "riscos": [
+    "Custo de frete volumétrico dependendo do tamanho",
+    "Expectativa de tamanho do produto vs. produto real recebido"
+   ],
+   "angulo_anuncio": "Transformação satisfatória 'antes e depois' de uma oficina ou caixa de ferramentas bagunçada.",
+   "veredito": "observar",
+   "motivo": "Tem excelente apelo visual para vídeos de arrumação e ASMR, mas exige validação prévia da demanda no nicho de utilidades domésticas."
+  },
+  "sat_claude": 50
+ },
+ "serra tico-tico": {
+  "g_trends": 2.7637362637362637,
+  "interesse": 17,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 65,
+  "score": 35,
+  "confirmado": false,
+  "oportunidade": false,
+  "claude": {
+   "produto": "serra tico-tico",
+   "saturacao": 65,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 189.9,
+   "margem": "ok",
+   "riscos": [
+    "Riscos de segurança e acidentes no manuseio",
+    "Custo logístico elevado por peso e volume",
+    "Alta probabilidade de trocas por mau uso de compradores leigos"
+   ],
+   "angulo_anuncio": "Cortes artesanais perfeitos em madeira para projetos DIY de decoração.",
+   "veredito": "evitar",
+   "motivo": "Produto técnico de alto peso e risco operacional, com pouca apelo para compras impulsivas na plataforma."
+  },
+  "sat_claude": 65
+ },
+ "parafusadeira sem fio": {
+  "g_trends": 3.870748299319728,
+  "interesse": 19,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 75,
+  "score": 25,
+  "confirmado": false,
+  "oportunidade": false,
+  "claude": {
+   "produto": "parafusadeira sem fio",
+   "saturacao": 75,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 149.9,
+   "margem": "ok",
+   "riscos": [
+    "Forte concorrência com marketplaces tradicionais (Mercado Livre/Shopee)",
+    "Custo de frete por conta do peso da bateria/motor",
+    "Garantia e suporte técnico para defeitos de fabricação"
+   ],
+   "angulo_anuncio": "Demonstração rápida e prática montando móveis em segundos com facilidade.",
+   "veredito": "observar",
+   "motivo": "Produto commoditizado e sem apelo de novidade no TikTok Shop Brasil, dependendo muito de preço agressivo para conversão."
+  },
+  "sat_claude": 75
  },
  "aspirador portátil": {
-  "g_trends": 1.1330394072996683,
-  "interesse": 55,
-  "sustentado": false,
-  "crescimento": 13,
+  "g_trends": 1.1636363636363636,
+  "interesse": 61,
+  "sustentado": true,
+  "crescimento": 16,
   "saturacao": null,
-  "score": 6,
+  "score": 8,
   "confirmado": false,
   "oportunidade": false
  },
- "chave catraca": {
-  "g_trends": 1.0281385281385282,
-  "interesse": 67,
+ "esmerilhadeira": {
+  "g_trends": 1.0293501666617504,
+  "interesse": 77,
   "sustentado": true,
   "crescimento": 3,
   "saturacao": null,
@@ -59,23 +121,23 @@
   "confirmado": false,
   "oportunidade": false
  },
- "esmerilhadeira": {
-  "g_trends": 1.0217161638689987,
-  "interesse": 77,
+ "lixadeira orbital": {
+  "g_trends": 1.0519869621045006,
+  "interesse": 70,
   "sustentado": true,
-  "crescimento": 2,
+  "crescimento": 5,
   "saturacao": null,
-  "score": 1,
+  "score": 2,
   "confirmado": false,
   "oportunidade": false
  },
- "lixadeira orbital": {
-  "g_trends": 1.0232923131799534,
-  "interesse": 63,
+ "chave catraca": {
+  "g_trends": 1.0336466602451255,
+  "interesse": 68,
   "sustentado": true,
-  "crescimento": 2,
+  "crescimento": 3,
   "saturacao": null,
-  "score": 1,
+  "score": 2,
   "confirmado": false,
   "oportunidade": false
  },
@@ -107,7 +169,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Gabarito copiador de contornos": {
+ "Nível a laser 3D 16 linhas recarregável": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -115,7 +177,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Chave multifuncional para pia e encanamento 8 em 1": {
+ "Caneta teste de voltagem sem contato com display LCD": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -123,7 +185,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Adaptador rebitador para parafusadeira": {
+ "Gabarito dobrável de medição angular multifuncional": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -131,7 +193,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Kit extrator de parafusos espanados": {
+ "Parafusadeira dobrável recarregável com kit de ponteiras": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -139,7 +201,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Adaptador de furadeira para serra sabre": {
+ "Trena a laser portátil com fita métrica integrada": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -147,7 +209,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Caneta detectora de tensão sem contato": {
+ "Alicate decapador e crimpador multifuncional 8 em 1": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -155,7 +217,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Espátula aplicadora e raspadora de silicone 3 em 1": {
+ "Esquadro magnético para solda e montagem rápida": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -163,7 +225,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Mini motosserra portátil recarregável": {
+ "Chave de boca universal autorregulável para tubos e porcas": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -171,7 +233,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Nível laser autonivelante 360 graus": {
+ "Fita adesiva selante impermeável para vedação de vazamentos": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -179,7 +241,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Broca escalonada cônica de titânio": {
+ "Jogo de brocas escalonadas de titânio para metal e madeira": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
