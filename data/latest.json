@@ -1,32 +1,7 @@
 {
- "organizador de ferramentas": {
-  "g_trends": 6.578397212543554,
-  "interesse": 16,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 35,
-  "score": 65,
-  "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "organizador de ferramentas",
-   "saturacao": 35,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 79.9,
-   "margem": "boa",
-   "riscos": [
-    "Dimensões físicas que podem aumentar o custo do frete se for muito volumoso",
-    "Variação na resistência do material sintético/plástico"
-   ],
-   "angulo_anuncio": "Vídeo satisfatório de transformação 'antes e depois' de uma bancada/garagem totalmente bagunçada sendo organizada.",
-   "veredito": "testar",
-   "motivo": "Conteúdos de organização e satisfação visual performam muito bem no algoritmo do TikTok, sem riscos elétricos ou problemas de garantia técnica."
-  },
-  "sat_claude": 35
- },
  "medidor a laser": {
-  "g_trends": 25.571428571428573,
-  "interesse": 25,
+  "g_trends": 26.571428571428573,
+  "interesse": 26,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 45,
@@ -36,48 +11,73 @@
   "claude": {
    "produto": "medidor a laser",
    "saturacao": 45,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 89.9,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 99.9,
    "margem": "boa",
    "riscos": [
-    "Variação na precisão de modelos genéricos de baixo custo",
-    "Público pagante focado majoritariamente em reformas e profissionais de construção"
+    "Percepção de baixa precisão se o produto for muito genérico",
+    "Público-alvo mais específico (reformas, arquitetos, entusiastas de DIY)"
    ],
-   "angulo_anuncio": "Vídeo com forte apelo visual comparando o tempo gasto medindo uma sala inteira com trena comum vs. clique no laser.",
+   "angulo_anuncio": "Comparativo visual chocante: medir uma sala inteira em 2 segundos vs usar trena manual tradicional.",
    "veredito": "testar",
-   "motivo": "Produto com excelente efeito 'uau' para vídeo curto (demonstração rápida da luz laser), bom valor percebido e baixa taxa de defeito mecânico."
+   "motivo": "Possui efeito 'uau' visual excelente para vídeos curtos do TikTok, boa margem e resolve uma dor clara de forma prática."
   },
   "sat_claude": 45
  },
- "serra tico-tico": {
-  "g_trends": 4.2299651567944245,
-  "interesse": 21,
+ "organizador de ferramentas": {
+  "g_trends": 3.7024793388429753,
+  "interesse": 13,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 65,
-  "score": 35,
+  "saturacao": 60,
+  "score": 40,
+  "confirmado": false,
+  "oportunidade": true,
+  "claude": {
+   "produto": "organizador de ferramentas",
+   "saturacao": 60,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 59.9,
+   "margem": "ok",
+   "riscos": [
+    "Baixo volume de busca e interesse no público jovem/geral",
+    "Volume físico do produto podendo encarecer o frete"
+   ],
+   "angulo_anuncio": "Transformação impressionante de 'antes e depois' de uma caixa ou bancada de ferramentas totalmente bagunçada.",
+   "veredito": "evitar",
+   "motivo": "Métricas de interesse baixas e baixo potencial de atração orgânica para conversão direta em loja social."
+  },
+  "sat_claude": 60
+ },
+ "serra tico-tico": {
+  "g_trends": 3.1517643028434392,
+  "interesse": 20,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 70,
+  "score": 30,
   "confirmado": false,
   "oportunidade": false,
   "claude": {
    "produto": "serra tico-tico",
-   "saturacao": 65,
+   "saturacao": 70,
    "concorrencia_tiktok_shop": "poucos",
    "preco_sugerido_brl": 189.9,
-   "margem": "ok",
+   "margem": "baixa",
    "riscos": [
-    "Risco elevado de acidentes e uso inadequado pelo consumidor final",
-    "Alto índice de trocas, devoluções e necessidade de assistência técnica",
-    "Baixo apelo de compra por impulso para o público geral do TikTok"
+    "Item de alto risco de segurança no manuseio",
+    "Peso e volume elevando o custo logístico",
+    "Pouco apelo de compra por impulso para o público geral"
    ],
-   "angulo_anuncio": "Projetos de marcenaria DIY e reformas em casa mostrando cortes precisos em madeira.",
+   "angulo_anuncio": "Cortes precisos e criativos em madeira para projetos de marcenaria DIY no final de semana.",
    "veredito": "evitar",
-   "motivo": "Produto muito específico e de alto risco operacional (segurança/garantia) que não se encaixa no perfil de compra por impulso característico do TikTok Shop."
+   "motivo": "Equipamento muito técnico e pesado, sem apelo de viralidade ou compra por impulso no feed do TikTok Shop."
   },
-  "sat_claude": 65
+  "sat_claude": 70
  },
  "parafusadeira sem fio": {
-  "g_trends": 6.943805010155721,
-  "interesse": 22,
+  "g_trends": 4.681890600106213,
+  "interesse": 19,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 75,
@@ -88,45 +88,26 @@
    "produto": "parafusadeira sem fio",
    "saturacao": 75,
    "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 149.9,
+   "preco_sugerido_brl": 139.9,
    "margem": "ok",
    "riscos": [
-    "Alta taxa de suporte/trocas devido a problemas com bateria ou motor em modelos baratinhos",
-    "Concorrência acirrada com grandes marcas e varejistas consolidados fora da plataforma"
+    "Forte concorrência de preços com marketplaces tradicionais",
+    "Custo de frete elevado por conta do peso",
+    "Risco de devoluções por expectativas de potência acima do real"
    ],
-   "angulo_anuncio": "Demonstrar a praticidade de montar móveis em casa sem esforço físico, mostrando o ganho de tempo.",
+   "angulo_anuncio": "Demonstração rápida de montagem de móveis em segundos sem fazer esforço físico.",
    "veredito": "observar",
-   "motivo": "Apesar do volume de buscas, ferramentas elétricas tradicionais enfrentam alta concorrência e exigem gestão complexa de garantia no e-commerce."
+   "motivo": "Apesar de ser um item útil, é um produto genérico e commodity com margem comprimida pela concorrência fora do TikTok Shop."
   },
   "sat_claude": 75
  },
  "aspirador portátil": {
-  "g_trends": 1.1381595503732909,
-  "interesse": 60,
+  "g_trends": 1.1018622672165979,
+  "interesse": 58,
   "sustentado": false,
-  "crescimento": 14,
+  "crescimento": 10,
   "saturacao": null,
-  "score": 7,
-  "confirmado": false,
-  "oportunidade": false
- },
- "esmerilhadeira": {
-  "g_trends": 1.016241162027039,
-  "interesse": 76,
-  "sustentado": true,
-  "crescimento": 2,
-  "saturacao": null,
-  "score": 1,
-  "confirmado": false,
-  "oportunidade": false
- },
- "lixadeira orbital": {
-  "g_trends": 1.02055673033591,
-  "interesse": 65,
-  "sustentado": true,
-  "crescimento": 2,
-  "saturacao": null,
-  "score": 1,
+  "score": 5,
   "confirmado": false,
   "oportunidade": false
  },
@@ -139,6 +120,26 @@
  },
  "kit brocas sds plus": {
   "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "esmerilhadeira": {
+  "g_trends": 0.9979945735519642,
+  "interesse": 75,
+  "sustentado": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "lixadeira orbital": {
+  "g_trends": 1.005065856129686,
+  "interesse": 52,
+  "sustentado": false,
+  "crescimento": 1,
   "saturacao": null,
   "score": 0,
   "confirmado": false,
@@ -159,8 +160,8 @@
   "oportunidade": false
  },
  "chave catraca": {
-  "g_trends": 1.0067962806424344,
-  "interesse": 65,
+  "g_trends": 1.0075842347382817,
+  "interesse": 71,
   "sustentado": true,
   "crescimento": 1,
   "saturacao": null,
