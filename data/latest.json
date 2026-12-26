@@ -1,7 +1,82 @@
 {
  "medidor a laser": {
-  "g_trends": 26.571428571428573,
-  "interesse": 26,
+  "g_trends": 30.214285714285715,
+  "interesse": 29,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 30,
+  "score": 70,
+  "confirmado": false,
+  "oportunidade": true,
+  "claude": {
+   "produto": "medidor a laser",
+   "saturacao": 30,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 89.9,
+   "margem": "boa",
+   "riscos": [
+    "Clientes podem ter dúvidas sobre a precisão em longas distâncias",
+    "Nicho focado em público específico (obras e reformas)"
+   ],
+   "angulo_anuncio": "Mostrar a facilidade de medir um cômodo inteiro sozinho em segundos, em contraste com a trena tradicional.",
+   "veredito": "testar",
+   "motivo": "Excelente para vídeos curtos de 'truques de obra' ou reformas residenciais, com boa margem e baixa saturação atual."
+  },
+  "sat_claude": 30
+ },
+ "organizador de ferramentas": {
+  "g_trends": 6.624203821656051,
+  "interesse": 15,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 35,
+  "score": 65,
+  "confirmado": false,
+  "oportunidade": true,
+  "claude": {
+   "produto": "organizador de ferramentas",
+   "saturacao": 35,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 69.9,
+   "margem": "boa",
+   "riscos": [
+    "Volume de embalagem grande para envio (cubagem)",
+    "Sensibilidade a preço em modelos plásticos"
+   ],
+   "angulo_anuncio": "Transformação da bagunça da garagem em um espaço extremamente organizado e funcional.",
+   "veredito": "testar",
+   "motivo": "Produtos de organização ('ASMR de organização') performam muito bem organicamente na plataforma."
+  },
+  "sat_claude": 35
+ },
+ "serra tico-tico": {
+  "g_trends": 2.086130086130086,
+  "interesse": 15,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 40,
+  "score": 60,
+  "confirmado": false,
+  "oportunidade": true,
+  "claude": {
+   "produto": "serra tico-tico",
+   "saturacao": 40,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 159.9,
+   "margem": "ok",
+   "riscos": [
+    "Produto de maior valor agregado, exigindo maior confiança do comprador",
+    "Custos de frete mais elevados pelo peso"
+   ],
+   "angulo_anuncio": "Cortes personalizados em madeira para projetos de decoração artesanal.",
+   "veredito": "observar",
+   "motivo": "Boa demanda por projetos DIY, mas ticket mais alto e peso podem impactar a logística inicial no TikTok Shop."
+  },
+  "sat_claude": 40
+ },
+ "kit brocas sds plus": {
+  "g_trends": 4.571428571428571,
+  "interesse": 4,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 45,
@@ -9,49 +84,24 @@
   "confirmado": false,
   "oportunidade": true,
   "claude": {
-   "produto": "medidor a laser",
+   "produto": "kit brocas sds plus",
    "saturacao": 45,
    "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 99.9,
-   "margem": "boa",
+   "preco_sugerido_brl": 49.9,
+   "margem": "ok",
    "riscos": [
-    "Percepção de baixa precisão se o produto for muito genérico",
-    "Público-alvo mais específico (reformas, arquitetos, entusiastas de DIY)"
+    "Baixo apelo visual para demonstração em vídeo",
+    "Concorrência forte com o varejo tradicional de construção"
    ],
-   "angulo_anuncio": "Comparativo visual chocante: medir uma sala inteira em 2 segundos vs usar trena manual tradicional.",
-   "veredito": "testar",
-   "motivo": "Possui efeito 'uau' visual excelente para vídeos curtos do TikTok, boa margem e resolve uma dor clara de forma prática."
+   "angulo_anuncio": "Demonstrar a durabilidade perfurando concreto resistente sem travar.",
+   "veredito": "observar",
+   "motivo": "Produto utilitário de baixa carga de entretenimento visual no TikTok, exigindo criativos muito técnicos para conversão."
   },
   "sat_claude": 45
  },
- "organizador de ferramentas": {
-  "g_trends": 3.7024793388429753,
-  "interesse": 13,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 60,
-  "score": 40,
-  "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "organizador de ferramentas",
-   "saturacao": 60,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 59.9,
-   "margem": "ok",
-   "riscos": [
-    "Baixo volume de busca e interesse no público jovem/geral",
-    "Volume físico do produto podendo encarecer o frete"
-   ],
-   "angulo_anuncio": "Transformação impressionante de 'antes e depois' de uma caixa ou bancada de ferramentas totalmente bagunçada.",
-   "veredito": "evitar",
-   "motivo": "Métricas de interesse baixas e baixo potencial de atração orgânica para conversão direta em loja social."
-  },
-  "sat_claude": 60
- },
- "serra tico-tico": {
-  "g_trends": 3.1517643028434392,
-  "interesse": 20,
+ "parafusadeira sem fio": {
+  "g_trends": 4.749206349206349,
+  "interesse": 26,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 70,
@@ -59,55 +109,38 @@
   "confirmado": false,
   "oportunidade": false,
   "claude": {
-   "produto": "serra tico-tico",
+   "produto": "parafusadeira sem fio",
    "saturacao": 70,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 189.9,
-   "margem": "baixa",
+   "concorrencia_tiktok_shop": "muitos",
+   "preco_sugerido_brl": 129.9,
+   "margem": "ok",
    "riscos": [
-    "Item de alto risco de segurança no manuseio",
-    "Peso e volume elevando o custo logístico",
-    "Pouco apelo de compra por impulso para o público geral"
+    "Alta saturação de anúncios de ferramentas importadas baratas",
+    "Problemas potenciais com garantia e pós-venda"
    ],
-   "angulo_anuncio": "Cortes precisos e criativos em madeira para projetos de marcenaria DIY no final de semana.",
-   "veredito": "evitar",
-   "motivo": "Equipamento muito técnico e pesado, sem apelo de viralidade ou compra por impulso no feed do TikTok Shop."
+   "angulo_anuncio": "Montagem rápida de móveis DIY (faça você mesmo) comparando com o esforço manual.",
+   "veredito": "testar",
+   "motivo": "Apresenta forte interesse de busca e alto potencial de demonstração visual (antes e depois da montagem)."
   },
   "sat_claude": 70
  },
- "parafusadeira sem fio": {
-  "g_trends": 4.681890600106213,
-  "interesse": 19,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 75,
-  "score": 25,
-  "confirmado": false,
-  "oportunidade": false,
-  "claude": {
-   "produto": "parafusadeira sem fio",
-   "saturacao": 75,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 139.9,
-   "margem": "ok",
-   "riscos": [
-    "Forte concorrência de preços com marketplaces tradicionais",
-    "Custo de frete elevado por conta do peso",
-    "Risco de devoluções por expectativas de potência acima do real"
-   ],
-   "angulo_anuncio": "Demonstração rápida de montagem de móveis em segundos sem fazer esforço físico.",
-   "veredito": "observar",
-   "motivo": "Apesar de ser um item útil, é um produto genérico e commodity com margem comprimida pela concorrência fora do TikTok Shop."
-  },
-  "sat_claude": 75
- },
  "aspirador portátil": {
-  "g_trends": 1.1018622672165979,
-  "interesse": 58,
+  "g_trends": 1.0777341937660803,
+  "interesse": 56,
   "sustentado": false,
-  "crescimento": 10,
+  "crescimento": 8,
   "saturacao": null,
-  "score": 5,
+  "score": 4,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "chave catraca": {
+  "g_trends": 1.020221787345075,
+  "interesse": 69,
+  "sustentado": true,
+  "crescimento": 2,
+  "saturacao": null,
+  "score": 1,
   "confirmado": false,
   "oportunidade": false
  },
@@ -118,16 +151,9 @@
   "confirmado": false,
   "oportunidade": false
  },
- "kit brocas sds plus": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
  "esmerilhadeira": {
-  "g_trends": 0.9979945735519642,
-  "interesse": 75,
+  "g_trends": 0.9924009036763196,
+  "interesse": 74,
   "sustentado": true,
   "crescimento": 0,
   "saturacao": null,
@@ -136,10 +162,10 @@
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 1.005065856129686,
-  "interesse": 52,
-  "sustentado": false,
-  "crescimento": 1,
+  "g_trends": 0.992807784515583,
+  "interesse": 62,
+  "sustentado": true,
+  "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "confirmado": false,
@@ -159,11 +185,81 @@
   "confirmado": false,
   "oportunidade": false
  },
- "chave catraca": {
-  "g_trends": 1.0075842347382817,
-  "interesse": 71,
-  "sustentado": true,
-  "crescimento": 1,
+ "fita dupla face transparente nano": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "mini lanterna tatico recarregavel chaveiro": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "lâmpada com sensor de movimento sem fio": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "suporte adesivo para controle remoto": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "rolo de pintura anti respingo com reservatorio": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "organizador giratorio para temperos": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "vedador de porta em silicone adesivo": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "mini seladora de embalagens a vacuo portatil": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "chave de fenda eletrica sem fio recarregavel": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "limpador de vidros magnetico dupla face": {
+  "novo": true,
+  "crescimento": 0,
   "saturacao": null,
   "score": 0,
   "confirmado": false,
