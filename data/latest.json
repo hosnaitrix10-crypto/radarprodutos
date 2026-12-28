@@ -1,7 +1,7 @@
 {
- "organizador de ferramentas": {
-  "g_trends": 5.337979094076655,
-  "interesse": 13,
+ "kit brocas sds plus": {
+  "g_trends": 4.571428571428571,
+  "interesse": 4,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 25,
@@ -9,48 +9,25 @@
   "confirmado": false,
   "oportunidade": true,
   "claude": {
-   "produto": "organizador de ferramentas",
+   "produto": "kit brocas sds plus",
    "saturacao": 25,
    "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 49.9,
-   "margem": "boa",
+   "preco_sugerido_brl": 69.9,
+   "margem": "baixa",
    "riscos": [
-    "Volume e peso podem encarecer o frete"
+    "item técnico e sem apelo de compra por impulso",
+    "baixo potencial de engajamento em vídeos curtos",
+    "peso elevado impactando custos de frete"
    ],
-   "angulo_anuncio": "Transforme sua garagem bagunçada em um espaço profissional e organizado",
-   "veredito": "testar",
-   "motivo": "Excelente potencial para vídeos de 'antes e depois', muito engajamento no TikTok."
+   "angulo_anuncio": "Demonstração de perfuração em concreto sem travamento em comparação a brocas comuns",
+   "veredito": "evitar",
+   "motivo": "Demanda e interesse muito baixos (interesse 4) no TikTok Shop, sendo um produto estritamente utilitário com pouca tração para o formato de vídeo de descoberta."
   },
   "sat_claude": 25
  },
- "medidor a laser": {
-  "g_trends": 27.714285714285715,
-  "interesse": 27,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 30,
-  "score": 70,
-  "confirmado": false,
-  "oportunidade": true,
-  "claude": {
-   "produto": "medidor a laser",
-   "saturacao": 30,
-   "concorrencia_tiktok_shop": "poucos",
-   "preco_sugerido_brl": 65.0,
-   "margem": "boa",
-   "riscos": [
-    "Percepção de utilidade restrita ao público DIY ou profissional",
-    "Necessidade de explicação clara do produto"
-   ],
-   "angulo_anuncio": "Chega de trena manual! Meça qualquer cômodo sozinho em segundos",
-   "veredito": "testar",
-   "motivo": "Boa margem, apelo visual forte para vídeos curtos e concorrência ainda baixa no TikTok Shop."
-  },
-  "sat_claude": 30
- },
  "serra tico-tico": {
-  "g_trends": 4.052449965493444,
-  "interesse": 25,
+  "g_trends": 2.975286317058469,
+  "interesse": 21,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 40,
@@ -60,23 +37,23 @@
   "claude": {
    "produto": "serra tico-tico",
    "saturacao": 40,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 129.9,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 189.9,
    "margem": "ok",
    "riscos": [
-    "Ticket médio mais alto",
-    "Cuidados com segurança e restrições de envio"
+    "políticas de moderação sobre demonstração de ferramentas com lâminas perigosas",
+    "público nichado voltado para marcenaria/hobby avançado",
+    "custo logístico e risco de avaria no transporte"
    ],
-   "angulo_anuncio": "Faça seus próprios móveis e projetos de marcenaria em casa facilmente",
+   "angulo_anuncio": "Cortes curvos e personalizados em madeira para projetos caseiros rápidos",
    "veredito": "observar",
-   "motivo": "Interesse crescente, mas exige criadores especializados para demonstrar o uso com segurança."
+   "motivo": "Apresenta crescimento de buscas, mas a conversão no TikTok Shop sofre com barreiras de segurança de conteúdo e menor apelo para o consumidor casual."
   },
   "sat_claude": 40
  },
- "Pistola de cola quente sem fio": {
-  "novo": true,
-  "g_trends": 7.464285714285714,
-  "interesse": 6,
+ "organizador de ferramentas": {
+  "g_trends": 43.142857142857146,
+  "interesse": 42,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": 45,
@@ -84,84 +61,85 @@
   "confirmado": false,
   "oportunidade": true,
   "claude": {
-   "produto": "Pistola de cola quente sem fio",
+   "produto": "organizador de ferramentas",
    "saturacao": 45,
    "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 45.0,
+   "preco_sugerido_brl": 89.9,
    "margem": "boa",
    "riscos": [
-    "Qualidade da bateria e aquecimento rápido são cruciais para evitar avaliações negativas"
+    "expectativa de tamanho e capacidade versus dimensões reais",
+    "necessidade de material de alta densidade/resistência para evitar avaliações negativas"
    ],
-   "angulo_anuncio": "Sem fios atrapalhando seus trabalhos de artesanato e reparos rápidos",
+   "angulo_anuncio": "Transformação antes e depois: o fim da bagunça no porta-malas ou na oficina",
    "veredito": "testar",
-   "motivo": "Produto ideal para o público de artesanato e DIY, com alta viralização em vídeos curtos."
+   "motivo": "Maior nível de interesse relativo do grupo (42), com alto potencial visual para vídeos de 'organização satisfatória' e público amplo."
   },
   "sat_claude": 45
  },
- "Lanterna de LED de cabeça recarregável": {
-  "novo": true,
-  "g_trends": 4.571428571428571,
-  "interesse": 4,
+ "medidor a laser": {
+  "g_trends": 1.6445993031358885,
+  "interesse": 3,
   "sustentado": false,
-  "crescimento": 100,
-  "saturacao": 50,
-  "score": 50,
+  "crescimento": 64,
+  "saturacao": 30,
+  "score": 45,
   "confirmado": false,
   "oportunidade": true,
   "claude": {
-   "produto": "Lanterna de LED de cabeça recarregável",
-   "saturacao": 50,
-   "concorrencia_tiktok_shop": "medio",
-   "preco_sugerido_brl": 35.0,
+   "produto": "medidor a laser",
+   "saturacao": 30,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 79.9,
    "margem": "boa",
    "riscos": [
-    "Produto comoditizado com muitos vendedores similares"
+    "volume de interesse muito restrito no momento (interesse 3)",
+    "dúvidas do comprador quanto à calibração e uso sob luz solar forte"
    ],
-   "angulo_anuncio": "Trabalhe ou faça trilhas à noite com as mãos totalmente livres",
+   "angulo_anuncio": "Meça qualquer ambiente ou parede sozinho em 1 segundo sem precisar de ajudante",
    "veredito": "observar",
-   "motivo": "Interesse baixo no momento, embora tenha bom apelo para criadores de nicho de aventura/reparos."
+   "motivo": "Embora tenha formato de gadget atraente, o nível de interesse atual na plataforma é quase nulo no Brasil, sem sinais claros de escala no curto prazo."
   },
-  "sat_claude": 50
+  "sat_claude": 30
  },
  "parafusadeira sem fio": {
-  "g_trends": 5.037900874635568,
+  "g_trends": 4.013029315960912,
   "interesse": 18,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": 70,
-  "score": 30,
+  "saturacao": 75,
+  "score": 25,
   "confirmado": false,
   "oportunidade": false,
   "claude": {
    "produto": "parafusadeira sem fio",
-   "saturacao": 70,
+   "saturacao": 75,
    "concorrencia_tiktok_shop": "muitos",
-   "preco_sugerido_brl": 89.9,
-   "margem": "baixa",
+   "preco_sugerido_brl": 149.9,
+   "margem": "ok",
    "riscos": [
-    "Alta concorrência com marcas tradicionais",
-    "Logística e frete pesados",
-    "Taxa de devolução por defeito"
+    "alta concorrência de lojistas com modelos genéricos de baixo custo",
+    "devoluções decorrentes de torque/autonomia de bateria abaixo da expectativa",
+    "guerra de preços em lives e vitrines"
    ],
-   "angulo_anuncio": "Demonstração de força e praticidade em móveis montados em casa sem esforço",
-   "veredito": "observar",
-   "motivo": "Produto com pico de interesse mas alta saturação de anúncios genéricos na plataforma."
+   "angulo_anuncio": "Monte qualquer móvel em minutos sem cansar a mão e sem pagar montador",
+   "veredito": "testar",
+   "motivo": "Produto com apelo visual clássico para o TikTok Shop, forte apelo DIY e conversão consistente se ofertado em kit completo com acessórios."
   },
-  "sat_claude": 70
+  "sat_claude": 75
  },
  "aspirador portátil": {
-  "g_trends": 1.0529228640608785,
-  "interesse": 53,
+  "g_trends": 1.0619317939305988,
+  "interesse": 55,
   "sustentado": false,
-  "crescimento": 5,
+  "crescimento": 6,
   "saturacao": null,
-  "score": 2,
+  "score": 3,
   "confirmado": false,
   "oportunidade": false
  },
  "chave catraca": {
-  "g_trends": 1.0212430639918575,
-  "interesse": 68,
+  "g_trends": 1.0245371780553016,
+  "interesse": 67,
   "sustentado": true,
   "crescimento": 2,
   "saturacao": null,
@@ -176,16 +154,9 @@
   "confirmado": false,
   "oportunidade": false
  },
- "kit brocas sds plus": {
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
  "esmerilhadeira": {
-  "g_trends": 0.9852954282149542,
-  "interesse": 73,
+  "g_trends": 0.963296377971785,
+  "interesse": 70,
   "sustentado": true,
   "crescimento": 0,
   "saturacao": null,
@@ -194,8 +165,8 @@
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 0.9634217904414161,
-  "interesse": 65,
+  "g_trends": 0.9978639394135542,
+  "interesse": 68,
   "sustentado": true,
   "crescimento": 0,
   "saturacao": null,
@@ -217,7 +188,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Mini furadeira elétrica recarregável": {
+ "Copiador de contorno com trava para pisos e marcenaria": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -225,7 +196,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Fita dupla face transparente extra forte": {
+ "Caneta detectora de voltagem sem contato com display digital": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -233,7 +204,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Nível a laser magnético": {
+ "Removedor e aplicador de silicone e rejunte 3 em 1": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -241,7 +212,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Organizador de cabos adesivo flexível": {
+ "Nível a laser autonivelante 16 linhas 4D com controle remoto": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -249,7 +220,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Chave de fenda catraca multiuso": {
+ "Chave inglesa universal multifuncional de aperto rápido": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -257,7 +228,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Suporte magnético para ferramentas": {
+ "Gabarito guia localizador de furos para cerâmica e marcenaria": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -265,7 +236,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Cortador de piso manual portátil": {
+ "Trena digital a laser integrada com fita métrica retrátil": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -273,7 +244,23 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Protetor de borracha para cantos de parede": {
+ "Kit extrator de parafusos espanados e danificados": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Esguicho de alta pressão turbo para mangueira de jardim": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Misturador helicoidal de tinta e argamassa para furadeira": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
