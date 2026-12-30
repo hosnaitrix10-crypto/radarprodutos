@@ -1,7 +1,7 @@
 {
  "parafusadeira sem fio": {
-  "g_trends": 7.218045112781955,
-  "interesse": 23,
+  "g_trends": 10.216027874564459,
+  "interesse": 25,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -10,8 +10,8 @@
   "oportunidade": true
  },
  "medidor a laser": {
-  "g_trends": 31.357142857142858,
-  "interesse": 30,
+  "g_trends": 22.357142857142858,
+  "interesse": 21,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -20,8 +20,8 @@
   "oportunidade": true
  },
  "serra tico-tico": {
-  "g_trends": 3.1889400921658986,
-  "interesse": 24,
+  "g_trends": 2.333951762523191,
+  "interesse": 21,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -30,8 +30,8 @@
   "oportunidade": true
  },
  "organizador de ferramentas": {
-  "g_trends": 42.392857142857146,
-  "interesse": 41,
+  "g_trends": 35.07142857142857,
+  "interesse": 34,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -39,23 +39,23 @@
   "confirmado": false,
   "oportunidade": true
  },
- "aspirador portátil": {
-  "g_trends": 1.1021666866914974,
-  "interesse": 60,
+ "chave catraca": {
+  "g_trends": 1.0423626887611919,
+  "interesse": 69,
   "sustentado": true,
-  "crescimento": 10,
+  "crescimento": 4,
   "saturacao": null,
-  "score": 5,
+  "score": 2,
   "confirmado": false,
   "oportunidade": false
  },
- "chave catraca": {
-  "g_trends": 1.061893287435456,
-  "interesse": 68,
-  "sustentado": true,
-  "crescimento": 6,
+ "aspirador portátil": {
+  "g_trends": 1.0157335112017891,
+  "interesse": 57,
+  "sustentado": false,
+  "crescimento": 2,
   "saturacao": null,
-  "score": 3,
+  "score": 1,
   "confirmado": false,
   "oportunidade": false
  },
@@ -74,8 +74,8 @@
   "oportunidade": false
  },
  "esmerilhadeira": {
-  "g_trends": 0.9641406521991412,
-  "interesse": 73,
+  "g_trends": 0.9508196721311475,
+  "interesse": 72,
   "sustentado": true,
   "crescimento": 0,
   "saturacao": null,
@@ -84,8 +84,8 @@
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 0.9870756505255902,
-  "interesse": 63,
+  "g_trends": 0.9660398540555711,
+  "interesse": 60,
   "sustentado": true,
   "crescimento": 0,
   "saturacao": null,
@@ -101,6 +101,86 @@
   "oportunidade": false
  },
  "lanterna led de trabalho": {
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Gabarito copiador de contornos": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Mini motosserra portátil a bateria": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Chave multifuncional para encanador e pia": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Trena a laser combinada com fita métrica": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Adaptador de furadeira para serra sabre": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Caneta detectora de voltagem sem contato": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Nível a laser autonivelante 360": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Adaptador rebitador para parafusadeira": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Alicate desencapador automático de fios": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Pulverizador elétrico de pressão recarregável": {
+  "novo": true,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
