@@ -1,7 +1,7 @@
 {
  "parafusadeira sem fio": {
-  "g_trends": 10.216027874564459,
-  "interesse": 25,
+  "g_trends": 43.214285714285715,
+  "interesse": 42,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -10,18 +10,8 @@
   "oportunidade": true
  },
  "medidor a laser": {
-  "g_trends": 22.357142857142858,
-  "interesse": 21,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
- },
- "serra tico-tico": {
-  "g_trends": 2.333951762523191,
-  "interesse": 21,
+  "g_trends": 18.25,
+  "interesse": 17,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -30,8 +20,8 @@
   "oportunidade": true
  },
  "organizador de ferramentas": {
-  "g_trends": 35.07142857142857,
-  "interesse": 34,
+  "g_trends": 44.964285714285715,
+  "interesse": 44,
   "sustentado": false,
   "crescimento": 100,
   "saturacao": null,
@@ -39,23 +29,55 @@
   "confirmado": false,
   "oportunidade": true
  },
- "chave catraca": {
-  "g_trends": 1.0423626887611919,
-  "interesse": 69,
-  "sustentado": true,
-  "crescimento": 4,
+ "Lavadora de alta pressão portátil a bateria": {
+  "novo": true,
+  "g_trends": 7.928571428571429,
+  "interesse": 7,
+  "sustentado": false,
+  "crescimento": 100,
   "saturacao": null,
-  "score": 2,
+  "score": 50,
+  "confirmado": false,
+  "oportunidade": true
+ },
+ "Pistola pulverizadora de pintura elétrica": {
+  "novo": true,
+  "g_trends": 16.0,
+  "interesse": 15,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": null,
+  "score": 50,
+  "confirmado": false,
+  "oportunidade": true
+ },
+ "serra tico-tico": {
+  "g_trends": 1.9832289351384118,
+  "interesse": 21,
+  "sustentado": false,
+  "crescimento": 98,
+  "saturacao": null,
+  "score": 49,
+  "confirmado": false,
+  "oportunidade": true
+ },
+ "aspirador portátil": {
+  "g_trends": 1.1403173295677416,
+  "interesse": 63,
+  "sustentado": true,
+  "crescimento": 14,
+  "saturacao": null,
+  "score": 7,
   "confirmado": false,
   "oportunidade": false
  },
- "aspirador portátil": {
-  "g_trends": 1.0157335112017891,
-  "interesse": 57,
-  "sustentado": false,
-  "crescimento": 2,
+ "chave catraca": {
+  "g_trends": 1.0637709282186156,
+  "interesse": 72,
+  "sustentado": true,
+  "crescimento": 6,
   "saturacao": null,
-  "score": 1,
+  "score": 3,
   "confirmado": false,
   "oportunidade": false
  },
@@ -74,8 +96,8 @@
   "oportunidade": false
  },
  "esmerilhadeira": {
-  "g_trends": 0.9508196721311475,
-  "interesse": 72,
+  "g_trends": 0.930737028131066,
+  "interesse": 70,
   "sustentado": true,
   "crescimento": 0,
   "saturacao": null,
@@ -84,9 +106,9 @@
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 0.9660398540555711,
-  "interesse": 60,
-  "sustentado": true,
+  "g_trends": 0.9251566330700082,
+  "interesse": 51,
+  "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
   "score": 0,
@@ -107,14 +129,6 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Gabarito copiador de contornos": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
  "Mini motosserra portátil a bateria": {
   "novo": true,
   "crescimento": 0,
@@ -123,7 +137,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Chave multifuncional para encanador e pia": {
+ "Trena laser digital com fita métrica": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -131,7 +145,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Trena a laser combinada com fita métrica": {
+ "Gabarito copiador de contornos para pisos": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -139,7 +153,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Adaptador de furadeira para serra sabre": {
+ "Nível laser autonivelante 360 graus": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -147,7 +161,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Caneta detectora de voltagem sem contato": {
+ "Chave de fenda elétrica recarregável de precisão": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -155,7 +169,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Nível a laser autonivelante 360": {
+ "Kit extrator de parafusos espanados": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -163,7 +177,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Adaptador rebitador para parafusadeira": {
+ "Caneta detectora de tensão sem contato": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -171,15 +185,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Alicate desencapador automático de fios": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Pulverizador elétrico de pressão recarregável": {
+ "Alicate decapador de fios automático": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
