@@ -1,83 +1,120 @@
 {
- "parafusadeira sem fio": {
-  "g_trends": 43.214285714285715,
-  "interesse": 42,
+ "serra tico-tico": {
+  "g_trends": 6.033795749704841,
+  "interesse": 21,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
+  "saturacao": 35,
+  "score": 65,
   "confirmado": false,
-  "oportunidade": true
+  "oportunidade": true,
+  "claude": {
+   "produto": "serra tico-tico",
+   "saturacao": 35,
+   "concorrencia_tiktok_shop": "poucos",
+   "preco_sugerido_brl": 169.9,
+   "margem": "baixa",
+   "riscos": [
+    "Frete elevado por peso",
+    "Risco de acidentes e devolução por falta de domínio técnico do comprador"
+   ],
+   "angulo_anuncio": "Criação de peças de marcenaria caseira simples mostrando cortes curvos com facilidade",
+   "veredito": "evitar",
+   "motivo": "Ferramenta pesada, técnica e de compra planejada, sem o apelo impulsivo e com logística desfavorável para TikTok Shop."
+  },
+  "sat_claude": 35
  },
  "medidor a laser": {
-  "g_trends": 18.25,
+  "g_trends": 21.785714285714285,
+  "interesse": 21,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 40,
+  "score": 60,
+  "confirmado": false,
+  "oportunidade": true,
+  "claude": {
+   "produto": "medidor a laser",
+   "saturacao": 40,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 79.9,
+   "margem": "boa",
+   "riscos": [
+    "Reclamações sobre calibração/precisão em ambientes muito iluminados"
+   ],
+   "angulo_anuncio": "Demonstração visual do fim do sofrimento com trena de fita que dobra e exige duas pessoas",
+   "veredito": "testar",
+   "motivo": "Produto com apelo visual imediato (gadget/laser), ticket acessível e logística leve ideal para TikTok Shop."
+  },
+  "sat_claude": 40
+ },
+ "organizador de ferramentas": {
+  "g_trends": 38.214285714285715,
+  "interesse": 37,
+  "sustentado": false,
+  "crescimento": 100,
+  "saturacao": 45,
+  "score": 55,
+  "confirmado": false,
+  "oportunidade": true,
+  "claude": {
+   "produto": "organizador de ferramentas",
+   "saturacao": 45,
+   "concorrencia_tiktok_shop": "medio",
+   "preco_sugerido_brl": 69.9,
+   "margem": "ok",
+   "riscos": [
+    "Custo de frete volumétrico dependendo do tamanho da caixa/maleta",
+    "Fragilidade de travas plásticas no transporte"
+   ],
+   "angulo_anuncio": "Vídeo satisfatório de 'antes e depois' organizando gavetas e bancadas caóticas",
+   "veredito": "testar",
+   "motivo": "Maior interesse relativo do lote (37) e forte apelo com vídeos do nicho de organização ('satisfying'), favorecendo compra por impulso."
+  },
+  "sat_claude": 45
+ },
+ "parafusadeira sem fio": {
+  "g_trends": 3.281125299281724,
   "interesse": 17,
   "sustentado": false,
   "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
+  "saturacao": 75,
+  "score": 25,
   "confirmado": false,
-  "oportunidade": true
- },
- "organizador de ferramentas": {
-  "g_trends": 44.964285714285715,
-  "interesse": 44,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
- },
- "Lavadora de alta pressão portátil a bateria": {
-  "novo": true,
-  "g_trends": 7.928571428571429,
-  "interesse": 7,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
- },
- "Pistola pulverizadora de pintura elétrica": {
-  "novo": true,
-  "g_trends": 16.0,
-  "interesse": 15,
-  "sustentado": false,
-  "crescimento": 100,
-  "saturacao": null,
-  "score": 50,
-  "confirmado": false,
-  "oportunidade": true
- },
- "serra tico-tico": {
-  "g_trends": 1.9832289351384118,
-  "interesse": 21,
-  "sustentado": false,
-  "crescimento": 98,
-  "saturacao": null,
-  "score": 49,
-  "confirmado": false,
-  "oportunidade": true
+  "oportunidade": false,
+  "claude": {
+   "produto": "parafusadeira sem fio",
+   "saturacao": 75,
+   "concorrencia_tiktok_shop": "muitos",
+   "preco_sugerido_brl": 119.9,
+   "margem": "ok",
+   "riscos": [
+    "Garantia e alto índice de devolução por torque fraco",
+    "Forte concorrência com grandes marcas consolidadas"
+   ],
+   "angulo_anuncio": "Montagem rápida de móveis e testes de força comparando com chave manual",
+   "veredito": "observar",
+   "motivo": "Interesse atual baixo (17) aliado a mercado saturado por grandes players e marcas tradicionais nos marketplaces."
+  },
+  "sat_claude": 75
  },
  "aspirador portátil": {
-  "g_trends": 1.1403173295677416,
-  "interesse": 63,
-  "sustentado": true,
-  "crescimento": 14,
+  "g_trends": 1.059825754183121,
+  "interesse": 56,
+  "sustentado": false,
+  "crescimento": 6,
   "saturacao": null,
-  "score": 7,
+  "score": 3,
   "confirmado": false,
   "oportunidade": false
  },
  "chave catraca": {
-  "g_trends": 1.0637709282186156,
-  "interesse": 72,
+  "g_trends": 1.0285697689856612,
+  "interesse": 67,
   "sustentado": true,
-  "crescimento": 6,
+  "crescimento": 3,
   "saturacao": null,
-  "score": 3,
+  "score": 2,
   "confirmado": false,
   "oportunidade": false
  },
@@ -96,8 +133,8 @@
   "oportunidade": false
  },
  "esmerilhadeira": {
-  "g_trends": 0.930737028131066,
-  "interesse": 70,
+  "g_trends": 0.9190654773971214,
+  "interesse": 69,
   "sustentado": true,
   "crescimento": 0,
   "saturacao": null,
@@ -106,8 +143,8 @@
   "oportunidade": false
  },
  "lixadeira orbital": {
-  "g_trends": 0.9251566330700082,
-  "interesse": 51,
+  "g_trends": 0.8355886332882273,
+  "interesse": 56,
   "sustentado": false,
   "crescimento": 0,
   "saturacao": null,
@@ -129,47 +166,7 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Mini motosserra portátil a bateria": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Trena laser digital com fita métrica": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Gabarito copiador de contornos para pisos": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Nível laser autonivelante 360 graus": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Chave de fenda elétrica recarregável de precisão": {
-  "novo": true,
-  "crescimento": 0,
-  "saturacao": null,
-  "score": 0,
-  "confirmado": false,
-  "oportunidade": false
- },
- "Kit extrator de parafusos espanados": {
+ "Trena a laser digital com fita integrada": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
@@ -185,7 +182,63 @@
   "confirmado": false,
   "oportunidade": false
  },
- "Alicate decapador de fios automático": {
+ "Gabarito duplicador de contornos": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Nível a laser autonivelante 360°": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Mini motosserra portátil a bateria": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Chave multifuncional para hidráulica e pias": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Kit extrator de parafusos espanados": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Desentupidor de alta pressão pneumático": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Parafusadeira elétrica de precisão recarregável": {
+  "novo": true,
+  "crescimento": 0,
+  "saturacao": null,
+  "score": 0,
+  "confirmado": false,
+  "oportunidade": false
+ },
+ "Spray selante impermeabilizante transparente": {
   "novo": true,
   "crescimento": 0,
   "saturacao": null,
